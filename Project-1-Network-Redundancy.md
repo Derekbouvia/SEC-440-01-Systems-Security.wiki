@@ -11,3 +11,10 @@
 Tip: Power on the VM in Vcenter and open the console
 Leave the console tab open and go back to the Vcenter tab
 Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console tab and press the ‘e’ key at the grub loader
+
+## xubuntu-wan configuration
+- Click icon in top right corner
+- edit settings
+- Select edit wired connections 1
+- Select IPv4 settings
+- Click add
