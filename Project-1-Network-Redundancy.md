@@ -58,6 +58,17 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 - Log into vyos1 box
 
 `configure`
+
 `set system host-name vyos1-derek`
+
 `set interfaces ethernet eth0 description "to WAN"`
 
+`set interfaces ethernet eth0 address 10.0.17.14/24`
+
+`set interfaces ethernet eth1 description "To LAN"`
+
+`set interfaces ethernet eth1 address 10.0.5.2/24`
+
+# Set default gateway and DNS server to SEC-350-Gateway Firewall (10.0.17.2), points WAN interface to the internet
+
+`set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
