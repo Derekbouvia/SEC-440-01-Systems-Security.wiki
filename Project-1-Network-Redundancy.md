@@ -320,4 +320,27 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 `auth      required        pam_google_authentication.so`
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(12).png)
+
+
+`sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak`
+
+`sudo nano /etc/ssh/sshd_config`
+
+- Change ChallengeResponseAuthentication from no to yes
+
+- Save and exit the file
+
+`sudo systemctl restart sshd.service`
+
+- Go to xubuntu-lan and ssh into web01
+
+`ssh root@10.0.5.100`
+
+## Set up vrrp
+
+https://docs.vyos.io/en/latest/configuration/highavailability/index.html
+
+
+
 
