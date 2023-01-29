@@ -18,3 +18,4 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 - Select edit wired connections 1
 - Select IPv4 settings
 - Click add
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed.png)
