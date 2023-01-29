@@ -55,3 +55,10 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(5).png)
 
+- Log into vyos1 box
+
+`configure
+set system host-name vyos1-derek
+set interfaces ethernet eth0 description "to WAN"
+`
+
