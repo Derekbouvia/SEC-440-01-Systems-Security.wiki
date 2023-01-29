@@ -72,3 +72,47 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 - Set default gateway and DNS server to SEC-350-Gateway Firewall (10.0.17.2), points WAN interface to the internet
 
 `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
+
+`set system name-server 10.0.17.2`
+
+`commit`
+
+`save`
+
+`show interfaces`
+
+- NAT rules
+
+`configure`
+
+`set nat source rule 10 description "NAT FROM WAN to LAN"`
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address 10.0.17.0/24`
+
+`set nat source rule 10 translation address masquerade`
+
+`commit`
+
+`save`
+
+`show nat source rule 10`
+
+- Configuring DNS forwarding
+
+`set service dns forwarding listen-address 10.0.5.1`
+
+`set service dns forwarding allow-from 10.0.5.0/24`
+
+`set service dns forwarding system`
+
+`set service ssh listen address 0.0.0.0`
+
+`commit`
+
+`save`
+
+`show service`
+
+`ping google.com`
