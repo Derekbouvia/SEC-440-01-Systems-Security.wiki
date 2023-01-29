@@ -36,4 +36,22 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(2).png)
 
+- Click spinning icon top right
+- Edit Settings
+-Edit wired connection 1
+- Select IPv4 Settings
+- Click add
+- Configure following Settings
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(4).png)
+
+- Click Save
+
+## vyos1 configuration
+- Go to Vcenter homepage to edit setting
+- Right click vm
+- Edit Settings
+- Change Network adapter 2 to SEC-440-01-LAN-derek.bouvia
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(5).png)
 
