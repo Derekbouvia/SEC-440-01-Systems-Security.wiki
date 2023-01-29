@@ -130,3 +130,99 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 -Change Network Adapter 2 to SEC-440-01-LAN-derek.bouvia
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(7).png)
+
+- Log into vyos2 box
+
+`configure`
+
+`set system host-name vyos2-derek`
+
+`set interfaces ethernet eth0 description "to WAN`
+
+`set interfaces ethernet eth0 address 10.0.17.74/24`
+
+`set interfaces ethernet eth1 description "To LAN"`
+
+`set interfaces ethernet eth1 address 10.0.5.3/24`
+
+- Set default gateway and DNS server to SEC-350-Gateway Firewall (10.0.17.2), points WAN interface to the internet
+
+`set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
+
+`set system name-server 10.0.17.2`
+
+`commit`
+
+`save`
+
+`show interfaces`
+
+- NAT rules
+
+`configure`
+
+`set nat source rule 10 description "NAT FROM WAN to LAN"`
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address 10.0.17.0/24`
+
+`set nat source rule 10 translation address masquerade`
+
+`commit`
+
+`save`
+
+`show service`
+
+- To test connecivity 
+
+`ping google.com`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(8).png)
+
+## Set up Web01
+- Vcenter homepage
+
+- Edit Settings
+
+- Change network adapter 1 to SEC-440-01-LAN-derek.bouvia
+
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(9).png)
+
+## Reset root password for Web01
+- Power on Web01
+
+- As VM starts quickly press the "e" key at the boot menu screen
+
+- You should now see a lot of text
+
+- Search for "rhgb quiet" and replace with "init=/bin/bash".
+
+- save and allow for reboot and wait for bash prompt
+
+- check status of root partition by running "mount | grep root"
+
+- Since we need read-write permission on write partition to change the password we need to run the following command
+
+`mount -o remount,rw /`
+
+- rerun the command below
+
+`mount | grep root`
+
+- Type `passwd root` (for username)
+
+- Enter new password twice
+
+- Enter the following command
+
+`touch / .autorelabel`
+
+-Reboot using the following command
+
+`exec /sbin/init`
+
+- Login to see if everything is working
+
