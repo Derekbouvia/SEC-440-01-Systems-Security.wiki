@@ -22,3 +22,11 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed.png)
+
+- Click Save
+- Open terminal
+- Ping 8.8.8.8 to see if there is internet connection
+
+https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(1).png
+
+
