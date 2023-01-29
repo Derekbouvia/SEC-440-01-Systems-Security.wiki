@@ -1,4 +1,13 @@
 # Network Redundancy
 - It is not uncommon to double the amount of equipment when addressing network, service and host redundancy. You will note that you have two vyos systems (vyos1 and vyos2). There are several ways to achieve redundancy, but VRRP is typically the choice when using vyos. You will also note that you have a new version of VYOS then previously exposed to. Some of the commands have changed such as gateway configuration.
 
-- You have at your disposal, a few IP's on the SEC440-WAN and access to that network. Your very own LAN and OPT networks to do what you wish.  Consult the  [Network Assignments](https://docs.google.com/spreadsheets/u/0/d/1U-Z5782lk_AtCqzfND0rPV1MzNhMMXZSQ3lcWXZ58zY/edit) table for further details.
+- You have at your disposal, a few IP's on the SEC440-WAN and access to that network. 
+
+- Your very own LAN and OPT networks to do what you wish.  Consult the  [Network Assignments](https://docs.google.com/spreadsheets/u/0/d/1U-Z5782lk_AtCqzfND0rPV1MzNhMMXZSQ3lcWXZ58zY/edit) table for further details.
+
+## References
+- https://docs.vyos.io/en/latest/configuration/highavailability/index.html
+- Follow the password reset instructions at: https://www.tecmint.com/reset-forgotten-root-password-in-centos-7-rhel-7/
+Tip: Power on the VM in Vcenter and open the console
+Leave the console tab open and go back to the Vcenter tab
+Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console tab and press the ‘e’ key at the grub loader
