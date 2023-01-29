@@ -12,6 +12,7 @@ Tip: Power on the VM in Vcenter and open the console
 Leave the console tab open and go back to the Vcenter tab
 Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console tab and press the ‘e’ key at the grub loader
 
+- First things first, Network adapters need to be on correct networks, Set passwords,IPs, hostnames on WAN, Setup xubuntu WAN,
 ## xubuntu-wan configuration
 - Click icon in top right corner
 - edit settings
@@ -28,5 +29,10 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 - Ping 8.8.8.8 to see if there is internet connection
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(1).png)
+
+## xubuntu-lan configuration
+- On vcenter homepage
+- Click edit settings
+- Change network adapter 1 to SEC440-01-LAN-derek.bouvia
 
 
