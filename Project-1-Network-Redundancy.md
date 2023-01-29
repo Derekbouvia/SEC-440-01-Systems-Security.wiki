@@ -280,3 +280,32 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(11).png)
 
+## Two-Factor Authentication
+
+- On web01 refer to article https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-8 to make changes
+
+- To install epel repository and Google Authenticator PAM module run the following command in terminal
+
+`sudo yum search epel`
+`sudo yum install epel-release`
+`sudo yum install google-authenticator qrencode-libs`
+`yum install google-authenticator`
+`google-authenticator`
+
+- These questiions will pop up
+
+`Do you want authentication tokens to be time-based (y/n) y.`
+
+`Answer yes to that and you’ll be presented with a QR code.` 
+
+`Scan that code with the Google Authenticator app, so you can add that account to your two-factor authentication app on your mobile device.` 
+
+`copy and save codes`
+
+`Next you will be asked: Do you want me to update your "~/.google_authenticator" file (y/n) y`
+
+`Then you will be asked: Do you want to disallow multiple uses of the same authentication token? This restricts you to one login about every 30s, but it increases your chances to notice or even prevent man-in-the-middle attacks (y/n) y`
+
+`After that you will be asked: By default, a new token is generated every 30 seconds by the mobile app. In order to compensate for possible time-skew between the client and the server, we allow an extra token before and after the current time. This allows for a time skew of up to 30 seconds between authentication server and client. If you experience problems with poor time synchronization, you can increase the window from its default size of 3 permitted codes (one previous code, the current code, the next code) to 17 permitted codes (the 8 previous codes, the current code, and the 8 next codes). This will permit for a time skew of up to 4 minutes between client and server. Do you want to do so? (y/n) n`
+
+`Finally, you will be asked: If the computer that you are logging into isn't hardened against brute-force login attempts, you can enable rate-limiting for the authentication module. By default, this limits attackers to no more than 3 login attempts every 30s. Do you want to enable rate-limiting (y/n) y`
