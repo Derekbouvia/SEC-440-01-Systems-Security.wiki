@@ -226,3 +226,57 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 - Login to see if everything is working
 
+## Configure Web01 IP address
+
+-Log in to web01
+
+- Type `nmtui`
+
+- Edit Connection
+
+- Change IPv4 from automatic to manual
+
+- IP address to 10.0.5.100/24
+
+- Gateway and DNS servers to 10.0.5.2
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(10).png)
+
+- go to main menu of nmtui
+
+- Select system hostname
+
+- Change hostname to web01-derek
+
+## Set up port forwarding and http to web01
+
+- Go to vyos1
+
+`configure`
+
+`show nat destination`
+
+`set nat destination rule 10 description "HTTP->WEB01 on WAN"`
+
+`set nat destination rule 10 destination port 80`
+
+`set nat destination rule 10 inbound-interface eth0`
+
+`set nat destination rule 10 protocol tcp`
+
+`set nat destination rule 10 translation address 10.0.5.100`
+
+`set nat destination rule 10 translation port 80`
+
+`commit`
+
+`save`
+
+`show NAT destination`
+
+- Repeat for vyos2
+
+- Go to web01 and ping 8.8.8.8 to test internet connectivity
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(11).png)
+
