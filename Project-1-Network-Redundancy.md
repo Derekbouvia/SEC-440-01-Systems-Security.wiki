@@ -57,8 +57,7 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 - Log into vyos1 box
 
-`configure
-set system host-name vyos1-derek
-set interfaces ethernet eth0 description "to WAN"
-`
+`configure`
+`set system host-name vyos1-derek`
+`set interfaces ethernet eth0 description "to WAN"`
 
