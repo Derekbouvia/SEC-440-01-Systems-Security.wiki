@@ -121,5 +121,12 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(6).png)
 
+## vyos2 configuration
 
+- Vcenter homepage
 
+- Click edit settings 
+
+-Change Network Adapter 2 to SEC-440-01-LAN-derek.bouvia
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(7).png)
