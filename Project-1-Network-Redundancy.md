@@ -69,6 +69,6 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 `set interfaces ethernet eth1 address 10.0.5.2/24`
 
-# Set default gateway and DNS server to SEC-350-Gateway Firewall (10.0.17.2), points WAN interface to the internet
+- Set default gateway and DNS server to SEC-350-Gateway Firewall (10.0.17.2), points WAN interface to the internet
 
 `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
