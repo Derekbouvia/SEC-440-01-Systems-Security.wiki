@@ -309,3 +309,15 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 `After that you will be asked: By default, a new token is generated every 30 seconds by the mobile app. In order to compensate for possible time-skew between the client and the server, we allow an extra token before and after the current time. This allows for a time skew of up to 30 seconds between authentication server and client. If you experience problems with poor time synchronization, you can increase the window from its default size of 3 permitted codes (one previous code, the current code, the next code) to 17 permitted codes (the 8 previous codes, the current code, and the 8 next codes). This will permit for a time skew of up to 4 minutes between client and server. Do you want to do so? (y/n) n`
 
 `Finally, you will be asked: If the computer that you are logging into isn't hardened against brute-force login attempts, you can enable rate-limiting for the authentication module. By default, this limits attackers to no more than 3 login attempts every 30s. Do you want to enable rate-limiting (y/n) y`
+
+- Configure OpenSSH to use MFA/2FA
+
+`sudo cp /etc/pam.d/sshd /etc/pam.d/sshd.bak`
+
+`sudo nano /etc/pam.d/sshd`
+
+-Add the following line to the end of the /etc/pam.d/sshd file
+
+`auth      required        pam_google_authentication.so`
+
+
