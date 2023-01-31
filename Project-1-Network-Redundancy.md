@@ -274,6 +274,20 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 `show NAT destination`
 
+`set nat destination rule 20 description "SSH->WEB01 on WAN"`
+
+`set nat destination rule 20 destination port 22`
+
+`set nat destination rule 20 inbound-interface eth0`
+
+`set nat destination rule 20 protocol tcp`
+
+`set nat destination rule 20 translation address 10.0.5.100`
+
+`set nat destination rule 20 translation port 22`
+
+`show nat destination rule 20`
+
 - Repeat for vyos2
 
 - Go to web01 and ping 8.8.8.8 to test internet connectivity
