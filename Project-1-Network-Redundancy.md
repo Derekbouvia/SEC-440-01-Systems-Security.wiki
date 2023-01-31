@@ -301,9 +301,13 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 - To install epel repository and Google Authenticator PAM module run the following command in terminal
 
 `sudo yum search epel`
+
 `sudo yum install epel-release`
+
 `sudo yum install google-authenticator qrencode-libs`
+
 `yum install google-authenticator`
+
 `google-authenticator`
 
 - These questiions will pop up
