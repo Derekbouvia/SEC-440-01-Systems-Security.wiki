@@ -255,7 +255,7 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 - Gateway and DNS servers to 10.0.5.2
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Screenshot%202023-01-29%20023524.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/nmtui.png)
 
 - go to main menu of nmtui
 
