@@ -22,7 +22,7 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 - Configure the following
 
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Screenshot%202023-01-29%20023524.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/unnamed%20(5).png)
 - Click Save
 - Open terminal
 - Ping 8.8.8.8 to see if there is internet connection
