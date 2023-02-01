@@ -88,7 +88,7 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 `set nat source rule 10 outbound-interface eth0`
 
-`set nat source rule 10 source address 10.0.17.0/24`
+`set nat source rule 10 source address 10.0.5.0/24`
 
 `set nat source rule 10 translation address masquerade`
 
@@ -164,7 +164,7 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 `set nat source rule 10 outbound-interface eth0`
 
-`set nat source rule 10 source address 10.0.17.0/24`
+`set nat source rule 10 source address 10.0.5.0/24`
 
 `set nat source rule 10 translation address masquerade`
 
@@ -172,9 +172,25 @@ Do an Actions -Power-Reset on Web01 and quickly click back to the Web01 console 
 
 `save`
 
+`show nat source rule 10`
+
+- Configure DNS forwarding
+
+`set service dns forwarding listen-address 10.0.5.1`
+
+`set service dns forwarding allow-from 10.0.5.0/24`
+
+`set service dns forwarding system`
+
+`set service ssh listen address 0.0.0.0`
+
+`commit`
+
+`save`
+
 `show service`
 
-- To test connecivity 
+- To test connectivity 
 
 `ping google.com`
 
