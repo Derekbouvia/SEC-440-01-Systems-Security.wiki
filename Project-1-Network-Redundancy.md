@@ -427,3 +427,57 @@ https://docs.vyos.io/en/latest/configuration/highavailability/index.html
 `commit`
 
 `save`
+
+*NAT rules* See above
+
+## Apache Installation on web01
+- On web01
+
+`sudo yum update`
+
+`yum install httpd`
+
+`systemctl start httpd`
+
+`systemctl enable httpd.service`
+
+`firewall-cmd --add-service=http --permanent`
+
+`firewall-cmd --reload`
+
+## Demo commands for the video
+
+- From WAN using the arp command, determine the real firewall host behind your virtual IP
+
+`arp -a`
+
+- From xubuntu-lan, determine active firewall using tracepath 10.0.17.2
+
+`tracepath -m 4 -b champain.edu`
+
+- Active WAN and LAN firewalls should be either vyos 1 or 2.
+
+- Kill the active firewall (it should be vyos1 or vyos2 for the active WAN/LAN connections
+(This is done manually, disconnect the network in vsphere)
+
+- Port forwarding should work from WAN to a virtual IP that fronts a team of vyos firewalls ->Web01
+http (2 points)
+
+`curl http://10.0.17.104`
+
+- ssh (2 points)
+with MFA (1 point)
+
+`ssh root@10.0.17.104`
+
+- xubuntu-lan should still be able to route to the internet (3 points)
+
+`ping google.com`
+
+- tracepath/traceroute from xubuntu-lan should show the first hop as the redundant firewall.
+
+`tracepath -m 4 -b champlain.edu`
+
+
+## Reflections:
+- This lab caused me a lot of issues aat different points. One of the big things was I had dns resolution issues so that I could have connectivity to set up MFA. I ultimately needed to change my DNS forwarding listening address to 10.0.5.2 from what i had it at which was 10.0.5.1 to fix the issue. 
