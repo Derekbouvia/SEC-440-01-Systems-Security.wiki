@@ -480,4 +480,4 @@ with MFA (1 point)
 
 
 ## Reflections:
-- This lab caused me a lot of issues aat different points. One of the big things was I had dns resolution issues so that I could have connectivity to set up MFA. I ultimately needed to change my DNS forwarding listening address to 10.0.5.2 from what i had it at which was 10.0.5.1 to fix the issue. 
+- This lab caused me a lot of issues aat different points. One of the big things was I had dns resolution issues so that I could have connectivity to set up MFA. I ultimately needed to change my DNS forwarding listening address to 10.0.5.2 from what i had it at which was 10.0.5.1 to fix the issue. I also had to set service dns forwarding listen-address 10.0.5.1 on my vyos2 which I somehow forgot to do.
