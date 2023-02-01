@@ -458,7 +458,8 @@ https://docs.vyos.io/en/latest/configuration/highavailability/index.html
 - Active WAN and LAN firewalls should be either vyos 1 or 2.
 
 - Kill the active firewall (it should be vyos1 or vyos2 for the active WAN/LAN connections
-(This is done manually, disconnect the network in vsphere)
+
+`(This is done manually, disconnect the network in vsphere)`
 
 - Port forwarding should work from WAN to a virtual IP that fronts a team of vyos firewalls ->Web01
 http (2 points)
