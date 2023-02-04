@@ -60,7 +60,7 @@
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Screenshot%202023-02-03%20223208.png)
 
-## Apache Installation on Web02
+## Apache Installation on web02
 
 on Web02 run the following commands:
 
