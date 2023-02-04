@@ -32,3 +32,6 @@
 | OPT            | 10.0.6.0/24  |
 | WAN            | 10.0.17.0/24 |
 
+## Web02 Configuration
+
+- Edit settings on vcenter as shown below
