@@ -1,4 +1,4 @@
-# Web and Proxy Redundancy
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/ha1.png)# Web and Proxy Redundancy
 
 ## Plan of Attack
 
@@ -136,6 +136,13 @@ on Web02 run the following commands:
 
 - On the Network 1 adapter add SEC440-01-OPT-derek.bouvia
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/ha1.png)
+
+- Go to ha2 on vcenter homepage
+
+- Right click -> edit settings
+
+- On the Network 1 adapter add SEC440-01-OPT-derek.bouvia
 
 
 
