@@ -56,4 +56,12 @@
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/web02_hostname.png)
 
+- Back on command line try to ping 8.8.8.8 to test internet connectivity
+
+
+
+
+
+
+
 
