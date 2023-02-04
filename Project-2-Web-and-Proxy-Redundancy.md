@@ -150,6 +150,8 @@ on Web02 run the following commands:
 
 - On vyos 1
 
+# Interfaces
+
 `show interfaces`
 
 `configure`
