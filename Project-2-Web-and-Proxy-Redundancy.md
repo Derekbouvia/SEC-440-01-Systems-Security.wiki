@@ -144,7 +144,7 @@ on Web02 run the following commands:
 
 - On the Network 1 adapter add SEC440-01-OPT-derek.bouvia
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/ha1.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/ha2.png)
 
 
 
