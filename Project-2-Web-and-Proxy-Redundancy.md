@@ -35,3 +35,5 @@
 ## Web02 Configuration
 
 - Edit settings on vcenter as shown below
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Web02_configs.png)
