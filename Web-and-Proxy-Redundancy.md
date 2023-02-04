@@ -10,3 +10,18 @@
 - ha proxy keepalive setup
 - VRRP on ha proxy setup
 
+
+| Hostname         | IP Address     |
+| ---------------- | -------------- |
+| xubuntu-wan      | 10.0.17.44/24  |
+| xubuntu-lan      | 10.0.5.6/24    |
+| vyos1-eth0 (wan) | 10.0.17.14/24  |
+| vyos1-eth1 (lan) | 10.0.5.2/24    |
+| vyos2-eth0 (wan) | 10.0.17.74/24  |
+| vyos2-eth1(lan)  | 10.0.5.3/24    |
+| vrrp(wan)        | 10.0.17.104/24 |
+| vrrp(lan)        | 10.0.5.1/24    |
+| web01(lan)       | 10.0.5.100/24  |
+| web02(lan)       | 10.0.5.101/24  |
+
+
