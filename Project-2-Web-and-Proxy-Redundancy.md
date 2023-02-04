@@ -200,7 +200,52 @@ on Web02 run the following commands:
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Screenshot%202023-02-04%20002712.png)
 
+- On vyos 2
 
+# Interfaces
 
+`show interfaces`
 
+`configure`
 
+`set interfaces ethernet eth2 description "To OPT"`
+
+`set interfaces ethernet eth2 address 10.0.6.2/24`
+
+`commit`
+
+`save`
+
+`show interfaces`
+
+# NAT Rules
+
+`configure`
+
+`set nat source rule 20 description "NAT FROM OPT to WAN"`
+
+`set nat source rule 20 outbound-interface eth2`
+
+`set nat source rule 20 source address 10.0.6.0/24`
+
+`set nat source rule 20 translation address masquerade`
+
+`commit`
+
+`save`
+
+`show nat source rule 20`
+
+# Configuring DNS forwarding
+
+`set service dns forwarding listen-address 10.0.6.1`
+
+`set service dns forwarding allow-from 10.0.6.0/24`
+
+`commit`
+
+`save`
+
+`show service`
+
+- Back on command line try to ping 8.8.8.8 to test internet connectivity
