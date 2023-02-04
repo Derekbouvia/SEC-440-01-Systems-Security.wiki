@@ -37,3 +37,17 @@
 - Edit settings on vcenter as shown below by changing network adapter 1 to SEC440-01-LAN-derek.bouvia
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Web02_configs.png)
+
+- Log in to Web01
+
+- type nmtui
+
+- Edit a connection
+
+- Change IPV4 Configuration from automatic to Manual
+
+- Configure Addresses to show 10.0.5.101/24
+
+- Set Gateway and DNS servers to 10.0.5.1
+
+
