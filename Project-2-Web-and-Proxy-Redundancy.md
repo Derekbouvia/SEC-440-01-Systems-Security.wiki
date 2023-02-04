@@ -34,6 +34,6 @@
 
 ## Web02 Configuration
 
-- Edit settings on vcenter as shown below
+- Edit settings on vcenter as shown below by changing network adapter 1 to SEC440-01-LAN-derek.bouvia
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Web02_configs.png)
