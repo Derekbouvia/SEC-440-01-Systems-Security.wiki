@@ -110,9 +110,9 @@ on Web02 run the following commands:
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/web02_index.html.png)
 
-## Add vyos 1, 2 on OPT Network
+## Add vyos 1, 2 to OPT Network
 
-- Go to vyos1 
+- Go to vyos1 on vcenter homepage
 
 - Right click -> edit settings
 
@@ -120,12 +120,23 @@ on Web02 run the following commands:
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/OPT_new_vyos1.png)
 
-- Go to vyos2
+- Go to vyos2 on vcenter homepage
 
 - Right click -> edit settings
 
 - Add new network adapter and select SEC440-01-OPT-derek.bouvia
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/OPT_new_vyos2.png)
+
+## Add ha1 and ha2 to the OPT Network
+
+- Go to ha1 on vcenter homepage
+
+- Right click -> edit settings
+
+- On the Network 1 adapter add SEC440-01-OPT-derek.bouvia
+
+
+
 
 
