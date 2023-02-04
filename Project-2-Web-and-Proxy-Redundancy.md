@@ -50,4 +50,7 @@
 
 - Set Gateway and DNS servers to 10.0.5.1
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/nmtui4web02.png)
+
+
 
