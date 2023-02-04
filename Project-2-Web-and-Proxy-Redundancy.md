@@ -262,7 +262,7 @@ on Web02 run the following commands:
 
 `set high-availability vrrp group OPT interface eth2`
 
-`set high-availability vrrp group OPT priority '200``
+`set high-availability vrrp group OPT priority '200'`
 
 `set high-availability vrrp group OPT address 10.0.6.1/24`
 
