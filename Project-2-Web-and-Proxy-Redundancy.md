@@ -118,4 +118,6 @@ on Web02 run the following commands:
 
 - Add new network adapter and select SEC440-01-OPT-derek.bouvia
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/OPT_new_vyos1.png)
+
 
