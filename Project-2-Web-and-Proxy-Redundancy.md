@@ -94,7 +94,19 @@ on Web02 run the following commands:
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/cat_index.html.png)
 
+- Log in to web02
 
+`cd /var/www/html`
+
+`vi index.html`
+
+`type i for inserting text`
+
+`Welcome to Web02!`
+
+`press escape and then :wq! to save and exit`
+
+`type cat index.html to show web02 page content`
 
 
 
