@@ -252,3 +252,27 @@ on Web02 run the following commands:
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/vyos2.png)
 
+## Configure VRRP
+
+- Configure VRRP group on vyos1
+
+`configure`
+
+`set high-availability vrrp group OPT vrid 30`
+
+`set high-availability vrrp group OPT interface eth2`
+
+`set high-availability vrrp group OPT priority '200`
+
+`set high-availability vrrp group OPT address 10.0.6.1/24`
+
+`show high-availability vrrp`
+
+`commit`
+
+`save`
+
+`exit`
+
+`show vrrp`
+
