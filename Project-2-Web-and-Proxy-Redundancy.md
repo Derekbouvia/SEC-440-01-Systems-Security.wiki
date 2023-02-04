@@ -54,5 +54,6 @@
 
 - Set system hostname for Web02 to web02-derek
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/web02_hostname.png)
 
 
