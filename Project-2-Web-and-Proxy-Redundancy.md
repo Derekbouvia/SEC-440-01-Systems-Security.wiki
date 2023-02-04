@@ -108,8 +108,6 @@ on Web02 run the following commands:
 
 `type cat index.html to show web02 page content`
 
-
-
-
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/web02_index.html.png)
 
 
