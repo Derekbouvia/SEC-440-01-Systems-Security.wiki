@@ -276,3 +276,5 @@ on Web02 run the following commands:
 
 `show vrrp`
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/show%20vrrp.png)
+
