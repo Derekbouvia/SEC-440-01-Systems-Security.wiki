@@ -82,6 +82,17 @@ on Web02 run the following commands:
 
 `cd /var/www/html`
 
+`vi index.html`
+
+`type i for inserting text`
+
+`Welcome to Web01!`
+
+`press escape and then :wq! to save and exit`
+
+`type cat index.html to show web01 page content`
+
+
 
 
 
