@@ -60,6 +60,30 @@
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Screenshot%202023-02-03%20223208.png)
 
+## Apache Installation on Web02
+
+on Web02 run the following commands:
+
+`sudo yum update`
+
+`yum install httpd`
+
+`systemctl start httpd`
+
+`systemctl enable httpd.service`
+
+`firewall-cmd --add-service=http --permanent`
+
+`firewall-cmd --reload`
+
+## Creating webpages for web01 and web02
+
+- Log in to web01
+
+`cd /var/www/html`
+
+
+
 
 
 
