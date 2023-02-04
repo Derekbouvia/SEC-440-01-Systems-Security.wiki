@@ -210,7 +210,7 @@ on Web02 run the following commands:
 
 `set interfaces ethernet eth2 description "To OPT"`
 
-`set interfaces ethernet eth2 address 10.0.6.2/24`
+`set interfaces ethernet eth2 address 10.0.6.3/24`
 
 `commit`
 
