@@ -312,4 +312,4 @@ on Web02 run the following commands:
 
 - Edit the vi file to match the one shown below
 
-
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/netplanha1.png)
