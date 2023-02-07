@@ -399,5 +399,20 @@ https://tizutech.com/ubuntu-netplan-gateway4-has-been-deprecated/
 
 `sudo vi /etc/keepalived/keepalived.conf`
 
+enter the following:
+
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Screenshot%202023-02-06%20213611.png)
 
+- For the yellow entries sustitute accordingly:
+
+- enp0s8 =eth 1
+
+- BACKUP = MASTER
+
+- 100 = 101
+
+- 192.168.2.100 = 10.0.6.10
+
+`systemctl restart keepalived`
+
+`systemctl enable keepalived`
