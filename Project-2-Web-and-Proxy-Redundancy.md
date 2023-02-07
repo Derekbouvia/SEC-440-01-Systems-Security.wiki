@@ -313,3 +313,16 @@ on Web02 run the following commands:
 - Edit the vi file to match the one shown below
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/netplanha1.png)
+
+`sudo netplan apply`
+
+- Go to ha2 set  hostname
+
+`hostnamectl set-hostname ha2-derek`
+
+- Now we set IP address by doing the following
+
+`sudo vi /etc/netplan/*.yaml`
+
+- Edit the file to match the one below
+
