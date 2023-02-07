@@ -399,3 +399,5 @@ https://tizutech.com/ubuntu-netplan-gateway4-has-been-deprecated/
 
 `sudo vi /etc/keepalived/keepalived.conf`
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Screenshot%202023-02-06%20213611.png)
+
