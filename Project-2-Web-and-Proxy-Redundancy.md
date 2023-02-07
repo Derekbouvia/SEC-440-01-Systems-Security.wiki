@@ -399,7 +399,7 @@ https://tizutech.com/ubuntu-netplan-gateway4-has-been-deprecated/
 
 `sudo vi /etc/keepalived/keepalived.conf`
 
-# Define the script used to check if haproxy is still working
+>  Define the script used to check if haproxy is still working
 vrrp_script chk_haproxy {
     script "killall -0 haproxy"
     interval 2
