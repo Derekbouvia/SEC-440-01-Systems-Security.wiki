@@ -7,7 +7,7 @@
 - Add vyos 1, 2 on OPT Network
 - Add Eth2 to both vyos 1, 2
 - Adjust Port Forwarding IP to ha proxy
-- ha proxy keepalive setup
+- ha proxy keepalived setup
 - VRRP on ha proxy setup
 
 
@@ -328,5 +328,74 @@ on Web02 run the following commands:
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/netplanha2.png)
 
+`sudo netplan apply`
 
+## ha proxy keepalived setup
+
+- https://docs.vmware.com/en/vRealize-Operations/8.10/vrops-manager-load-balancing/GUID-EC001888-776B-42D5-9843-719EF08AB940.html
+https://tizutech.com/ubuntu-netplan-gateway4-has-been-deprecated/
+
+- Go to ha1
+
+`sudo apt install keepalived`
+
+`net.ipv4.ip_nonlocal_bind=1`
+
+`sysctl -p`
+
+`/etc/keepalived/keepalived.conf`
+
+`/etc/keepalived/keepalived.conf`
+
+`restart`
+
+`systemctl enable keepalived`
+
+`service keepalived restart`
+
+`service haproxy restart`
+
+`ip a | grep eth0`
+
+## ha proxy keepalived setup
+
+- https://www.learnitguide.net/2021/11/configure-ha-cluster-using-keepalived.html
+
+`sudo apt update`
+
+`sudo apt install -y haproxy`
+
+`sudo nano /etc/haproxy/haproxy.conf`
+
+`frontend myweb`
+
+`bind *:80`
+
+`option tcplog`
+
+`mode tcp`
+
+`default_backend web-servers`
+
+`backend web_servers`
+
+`mode tcp`
+
+`balance roundrobin`
+
+`option tcp-check`
+
+`server web01 10.0.5.100:80 check fall 3 rise 2`
+
+`server web02 10.0.5.101:80 check fall 3 rise 2`
+
+`systemctl restart haproxy`
+
+`systemctl enable haproxy`
+
+`sudo apt update`
+
+`sudo apt install -y keepalived`
+
+`sudo vi /etc/keepalived/keepalived.conf`
 
