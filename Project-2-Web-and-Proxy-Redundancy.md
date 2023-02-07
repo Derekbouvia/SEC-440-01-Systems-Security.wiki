@@ -301,3 +301,15 @@ on Web02 run the following commands:
 `show vrrp`
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/show%20vrrp%20vyos%202.png)
+
+## ha1 and ha2 hostname and IP addresses
+
+- Go to ha1
+
+`hostnamectl set-hostname ha1-derek`
+
+`sudo nano /etc/netplan/*.yaml`
+
+- Edit the vi file to match the one shown below
+
+
