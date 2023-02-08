@@ -435,6 +435,8 @@ enter the following:
 
 `curl 10.0.17.104`
 
+
+
 - On xubuntu-lan, open 4 new terminal windows, ssh into vyos1,vyos2,ha1 and ha2
 
 Terminal 1
@@ -452,6 +454,7 @@ Terminal 3
 Terminal 4
 
 `ssh champuser@10.0.6.11`
+
 
 
 - Bring down vyos1
@@ -472,11 +475,15 @@ Terminal 2 (vyos2)
 
 `show vrrp`
 
+
+
 - On xubuntu-wan
 
 `curl 10.0.17.104`
 
 `curl 10.0.17.104`
+
+
 
 - On xubuntu-lan, open a new terminal window ssh into web01, bring down ha1
 
@@ -484,11 +491,15 @@ Terminal 2 (vyos2)
 
 `sudo shutdown -h now`
 
+
+
 - On xubuntu-wan )web01 should not be up)
 
 `curl 10.0.17.104`
 
 `curl 10.0.17.104`
+
+
 
 - On xubuntu-lan ~ Terminal 3 (ha1) ip a ~ Terminal 4 (ha2) ipa ~ Terminal 3 (ha1)
 
