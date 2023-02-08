@@ -416,3 +416,14 @@ enter the following:
 `systemctl restart keepalived`
 
 `systemctl enable keepalived`
+
+ # Adjust Port Forwarding IP to ha proxy
+
+- Go to vyos1
+
+`set nat destination rule 10 translation address 10.0.6.11`
+
+- Go to vyos2 
+
+`set nat destination rule 10 translation address 10.0.6.10`
+
