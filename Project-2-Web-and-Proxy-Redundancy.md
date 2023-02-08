@@ -427,3 +427,75 @@ enter the following:
 
 `set nat destination rule 10 translation address 10.0.6.10`
 
+# Demo Video Commands
+
+- On xubuntu-wan
+
+`curl 10.0.17.104`
+
+`curl 10.0.17.104`
+
+- On xubuntu-lan, open 4 new terminal windows, ssh into vyos1,vyos2,ha1 and ha2
+
+Terminal 1
+
+`ssh vyos@10.0.17.14`
+
+Terminal 2
+
+`ssh vyos@10.0.17.85`
+
+Terminal 3
+
+`ssh champuser@10.0.6.11`
+
+Terminal 4
+
+`ssh champuser@10.0.6.11`
+
+
+- Bring down vyos1
+
+Terminal 1 (vyos1)
+
+`show vrrp`
+
+Terminal 2 (vyos2)
+
+`show vrrp`
+
+Terminal 1 (vyos1)
+
+power off
+
+Terminal 2 (vyos2)
+
+`show vrrp`
+
+- On xubuntu-wan
+
+`curl 10.0.17.104`
+
+`curl 10.0.17.104`
+
+- On xubuntu-lan, open a new terminal window ssh into web01, bring down ha1
+
+`sudo root@10.0.5.100`
+
+`sudo shutdown -h now`
+
+- On xubuntu-wan )web01 should not be up)
+
+`curl 10.0.17.104`
+
+`curl 10.0.17.104`
+
+- On xubuntu-lan ~ Terminal 3 (ha1) ip a ~ Terminal 4 (ha2) ipa ~ Terminal 3 (ha1)
+
+`sudo shutdown -h now ~ Terminal 4 (ha2) ipa`
+
+- On xubuntu-wan (web01 should not be up)
+
+`curl 10.0.17.104` 
+
+`curl 10.0.17.104`
