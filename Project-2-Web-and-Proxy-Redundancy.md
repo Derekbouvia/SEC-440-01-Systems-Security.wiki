@@ -445,7 +445,7 @@ Terminal 1
 
 Terminal 2
 
-`ssh vyos@10.0.17.85`
+`ssh vyos@10.0.17.74`
 
 Terminal 3
 
@@ -501,9 +501,21 @@ Terminal 2 (vyos2)
 
 
 
-- On xubuntu-lan ~ Terminal 3 (ha1) ip a ~ Terminal 4 (ha2) ipa ~ Terminal 3 (ha1)
+- On xubuntu-lan ~ Terminal 3 (ha1)
 
-`sudo shutdown -h now ~ Terminal 4 (ha2) ipa`
+`ip a`
+
+~ Terminal 4 (ha2) 
+
+`ip a` 
+
+~ Terminal 3 (ha1)
+
+`sudo shutdown -h now 
+
+- Terminal 4 (ha2)
+
+`ipa`
 
 - On xubuntu-wan (web01 should not be up)
 
