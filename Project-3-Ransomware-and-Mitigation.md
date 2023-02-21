@@ -1,1 +1,1 @@
-## Welcome to the simple ransomware wiki!
+ 
