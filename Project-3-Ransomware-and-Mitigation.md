@@ -1,3 +1,1 @@
-# Project 3: Ransomware  Proof of Concept and Mitigation
-
-- 
+# Welcome to the simple ransomware wiki!
