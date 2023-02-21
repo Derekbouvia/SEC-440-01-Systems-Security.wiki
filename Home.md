@@ -9,3 +9,5 @@ Welcome to the SEC-440-01-Systems-Security wiki!
 - Your presentation layer (the website) should be redundant across web1 and web2 (you did this with an index page in week 3 on web1 and web2)
 - Your application should be integrated with a remote and redundant database that can still operate with an outage of one or more of its database servers.
 - Your architecture should make use of redundant addresses such that your application is not pinned to an IP address that is liable to be unavailable if the server goes down.  For instance, your remote database IP should be virtual.
+
+## Wordpress
