@@ -45,3 +45,32 @@ sudo nano /etc/netplan/*.yaml
 Make the nano file match the image below
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip%203.PNG)
+
+# Install mysql and mariadb
+
+`sudo apt-get update`
+
+`sudo apt-get install mariadb-server`
+
+`sudo apt-get install mysql-server`
+
+# Log into mariadb
+
+`sudo systemctl start mariadb`
+
+`sudo mysql -u root -p`
+
+# Repeat on u2 and u3
+Creating a database
+on u1
+Make a database
+https://phoenixnap.com/kb/how-to-create-a-table-in-mysql
+CREATE DATABASE database_1;
+SHOW DATABASES;
+USE database_1;
+CREATE TABLE recipes(
+  name VARCHAR(255),
+  description TEXT,
+  ingredients TEXT
+);
+SHOW TABLES;
