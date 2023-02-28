@@ -8,4 +8,14 @@
 - Your application should be integrated with a remote and redundant database that can still operate with an outage of one or more of its database servers.
 - Your architecture should make use of redundant addresses such that your application is not pinned to an IP address that is liable to be unavailable if the server goes down.  For instance, your remote database IP should be virtual.
 
-## Wordpress
+Set Up u1, u2, and u3
+- On u1
+
+- On the vcenter homepage, click edit settings, change network adapter 1 to SEC440-01-LAN-derek.bouvia
+Open u1 and enter the following commands
+
+`hostnamectl set-hostname u1-derek`
+
+`sudo nano /etc/netplan/*.yaml`
+ 
+Make the nano file match the image below
