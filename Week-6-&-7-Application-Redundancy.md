@@ -21,3 +21,17 @@ Open u1 and enter the following commands
 Make the nano file match the image below
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip.PNG)
+
+On u1
+
+On the vcenter homepage, click edit settings, change network adapter 1 to SEC440-01-LAN-derek.bouvia Open u1 and enter the following commands
+
+hostnamectl set-hostname u1-derek
+
+sudo nano /etc/netplan/*.yaml
+
+Make the nano file match the image below
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip.PNG)
+
+
