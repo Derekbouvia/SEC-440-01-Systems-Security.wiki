@@ -26,7 +26,7 @@ On u1
 
 On the vcenter homepage, click edit settings, change network adapter 1 to SEC440-01-LAN-derek.bouvia Open u1 and enter the following commands
 
-hostnamectl set-hostname u1-derek
+hostnamectl set-hostname u2-derek
 
 sudo nano /etc/netplan/*.yaml
 
