@@ -8,7 +8,7 @@
 - Your application should be integrated with a remote and redundant database that can still operate with an outage of one or more of its database servers.
 - Your architecture should make use of redundant addresses such that your application is not pinned to an IP address that is liable to be unavailable if the server goes down.  For instance, your remote database IP should be virtual.
 
-Set Up u1, u2, and u3
+# Set Up u1, u2, and u3
 - On u1
 
 - On the vcenter homepage, click edit settings, change network adapter 1 to SEC440-01-LAN-derek.bouvia
