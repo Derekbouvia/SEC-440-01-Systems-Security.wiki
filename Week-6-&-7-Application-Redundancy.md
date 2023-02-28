@@ -19,3 +19,5 @@ Open u1 and enter the following commands
 `sudo nano /etc/netplan/*.yaml`
  
 Make the nano file match the image below
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip.PNG)
