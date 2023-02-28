@@ -22,7 +22,7 @@ Make the nano file match the image below
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip.PNG)
 
-On u1
+On u2
 
 On the vcenter homepage, click edit settings, change network adapter 1 to SEC440-01-LAN-derek.bouvia Open u1 and enter the following commands
 
@@ -32,6 +32,5 @@ sudo nano /etc/netplan/*.yaml
 
 Make the nano file match the image below
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip.PNG)
-
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip%202.PNG)
 
