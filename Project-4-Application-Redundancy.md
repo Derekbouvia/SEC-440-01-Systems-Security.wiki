@@ -16,7 +16,7 @@ Open u1 and enter the following commands
  
 Make the nano file match the image below
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/snip.PNG)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/u1netplanconfig.png)
 
 On u2
 
