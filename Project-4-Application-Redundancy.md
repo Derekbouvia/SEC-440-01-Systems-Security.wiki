@@ -242,4 +242,42 @@ on u1,u2,u3
 
 `SELECT * FROM students;`
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/mariadbtable.png)
+
+- Verify Replication on Node 2 and Node 3
+
+- on u2
+
+`mysql -u root -p`
+
+`SHOW DATABASES;`
+
+`USE classdb;`
+
+`SELECT * FROM students;`
+
+`INSERT INTO students VALUES (3,"nisha","sharma");`
+
+`SELECT * FROM students;`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/u2mariadb.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/u2mariadb3.png)
+
+- on u3
+
+`mysql -u root -p`
+
+`SHOW DATABASES;`
+
+`USE classdb;`
+
+`SHOW TABLES;`
+
+`SELECT * FROM students;`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/u3mariadb.png)
+
+
+
 
