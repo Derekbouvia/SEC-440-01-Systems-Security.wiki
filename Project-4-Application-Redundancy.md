@@ -19,6 +19,8 @@ Make the nano file match the image below
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/u1.png)
 On u2
 
+`sudo netplan apply`
+
 On the vcenter homepage, click edit settings, change network adapter 1 to SEC440-01-LAN-derek.bouvia Open u1 and enter the following commands
 
 hostnamectl set-hostname u2-derek
@@ -29,6 +31,7 @@ Make the nano file match the image below
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/u2.png)
 
+`sudo netplan apply`
 
 On u3
 
@@ -42,31 +45,32 @@ Make the nano file match the image below
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/U3%20netplan.png)
 
-# Install mysql and mariadb
+`sudo netplan apply`
+
+# Set up MariaDB and Configure Cluster
+
+- https://cloudinfrastructureservices.co.uk/how-to-setup-mariadb-clustering-on-ubuntu-20-04/
+
+## Install mysql and mariadb
+
+- On u1
 
 `sudo apt-get update`
 
-`sudo apt-get install mariadb-server`
-
-`sudo apt-get install mysql-server`
-
-# Log into mariadb
+`sudo apt-get install mariadb-server -y`
 
 `sudo systemctl start mariadb`
 
-`sudo mysql -u root -p`
+`sudo systemctl status mariadb`
 
-# Repeat on u2 and u3
-Creating a database
-on u1
-Make a database
-https://phoenixnap.com/kb/how-to-create-a-table-in-mysql
-CREATE DATABASE database_1;
-SHOW DATABASES;
-USE database_1;
-CREATE TABLE recipes(
-  name VARCHAR(255),
-  description TEXT,
-  ingredients TEXT
-);
-SHOW TABLES;
+`sudo mysql_secure_installation`
+
+``` Enter current password for root (enter for none):
+Switch to unix_socket authentication [Y/n] n
+Change the root password? [Y/n] Y
+New password:
+Re-enter new password:
+Remove anonymous users? [Y/n] Y
+Disallow root login remotely? [Y/n] Y
+Remove test database and access to it? [Y/n] Y
+Reload privilege tables now? [Y/n] Y
