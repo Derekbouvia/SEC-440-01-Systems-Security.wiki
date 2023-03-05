@@ -175,6 +175,8 @@ wsrep_sst_method=rsync
 wsrep_node_address="10.0.5.203"
 wsrep_node_name="mariadb03"
 
+```
+
 - save, close
 
 
