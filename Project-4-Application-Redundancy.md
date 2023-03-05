@@ -110,6 +110,9 @@ wsrep_sst_method=rsync
 wsrep_node_address="10.0.5.201"
 wsrep_node_name="mariadb01"
 
+```
+
+
 - Save, Close 
 
 - Node 2 Configuration
@@ -140,6 +143,8 @@ wsrep_sst_method=rsync
 # Galera Node Configuration
 wsrep_node_address="10.0.5.202"
 wsrep_node_name="mariadb02"
+```
+
 
 - Node 3 Configuration
 
