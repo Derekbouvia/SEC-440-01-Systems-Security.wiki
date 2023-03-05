@@ -81,7 +81,7 @@ Reload privilege tables now? [Y/n] Y
 
 ## Galera Cluster Configuration
 
-- Node 1 Configuration
+## Node 1 Configuration
 
 - On u1
 
@@ -115,7 +115,7 @@ wsrep_node_name="mariadb01"
 
 - Save, Close 
 
-- Node 2 Configuration
+## Node 2 Configuration
 
 - on u2
 
@@ -146,7 +146,7 @@ wsrep_node_name="mariadb02"
 ```
 
 
-- Node 3 Configuration
+## Node 3 Configuration
 
 - on u3
 
