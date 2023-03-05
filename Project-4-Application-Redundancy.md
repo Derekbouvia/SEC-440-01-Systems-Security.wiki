@@ -279,5 +279,20 @@ on u1,u2,u3
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/u3mariadb.png)
 
 
+## Set up haproxy
+
+https://severalnines.com/resources/whitepapers/mysql-load-balancing-with-haproxy/
+
+https://bobcares.com/blog/mysql-load-balancing-with-haproxy/
+
+https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-mysql-load-balancing-3
+
+## Set up haproxy user on mysql
+
+`mysql -u root -p; USE mysql; "INSERT INTO user (Host,User values ('10.0.6.10','haproxy_check'); FLUSH PRIVILEGES;"`
+
+`mysql -u root -p -e "GRANT ALL PRIVILEGES ON *.* TO 'haproxy_root'@'10.0.6.10' IDENTIFIED BY '<password>' WITH GRANT OPTION; FLUSH PRIVILEGES"`
+
+- enter password
 
 
