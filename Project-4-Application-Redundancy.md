@@ -74,3 +74,101 @@ Remove anonymous users? [Y/n] Y
 Disallow root login remotely? [Y/n] Y
 Remove test database and access to it? [Y/n] Y
 Reload privilege tables now? [Y/n] Y
+
+- Repeat above steps on u2, u3
+
+## Galera Cluster Configuration
+
+- Node 1 Configuration
+
+- On u1
+
+`sudo nano /etc/mysql/conf.d/galera.cnf`
+
+- The cnf needs to have the following added...
+
+``` [mysqld]
+binlog_format=ROW
+default-storage-engine=innodb
+innodb_autoinc_lock_mode=2
+bind-address=0.0.0.0
+
+# Galera Provider Configuration
+wsrep_on=ON
+wsrep_provider=/usr/lib/galera/libgalera_smm.so
+
+# Galera Cluster Configuration
+wsrep_cluster_name="galera_cluster"
+wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203"
+
+# Galera Synchronization Configuration
+wsrep_sst_method=rsync
+
+# Galera Node Configuration
+wsrep_node_address="10.0.5.201"
+wsrep_node_name="mariadb01"
+
+- Save, Close 
+
+- Node 2 Configuration
+
+- on u2
+
+`sudo nano /etc/mysql/conf.d/galera.cnf`
+
+- The cnf needs to have the following added...
+
+``` [mysqld]
+binlog_format=ROW
+default-storage-engine=innodb
+innodb_autoinc_lock_mode=2
+bind-address=0.0.0.0
+
+# Galera Provider Configuration
+wsrep_on=ON
+wsrep_provider=/usr/lib/galera/libgalera_smm.so
+
+# Galera Cluster Configuration
+wsrep_cluster_name="galera_cluster"
+wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203"
+
+# Galera Synchronization Configuration
+wsrep_sst_method=rsync
+
+# Galera Node Configuration
+wsrep_node_address="10.0.5.202"
+wsrep_node_name="mariadb02"
+
+- Node 3 Configuration
+
+- on u3
+
+`sudo nano /etc/mysql/conf.d/galera.cnf`
+
+- The cnf needs to have the following added...
+
+``` [mysqld]
+binlog_format=ROW
+default-storage-engine=innodb
+innodb_autoinc_lock_mode=2
+bind-address=0.0.0.0
+
+# Galera Provider Configuration
+wsrep_on=ON
+wsrep_provider=/usr/lib/galera/libgalera_smm.so
+
+# Galera Cluster Configuration
+wsrep_cluster_name="galera_cluster"
+wsrep_cluster_address="gcomm://10.0.5.201,10.0.5.202,10.0.5.203"
+
+# Galera Synchronization Configuration
+wsrep_sst_method=rsync
+
+# Galera Node Configuration
+wsrep_node_address="10.0.5.203"
+wsrep_node_name="mariadb03"
+
+- save, close
+
+
+
