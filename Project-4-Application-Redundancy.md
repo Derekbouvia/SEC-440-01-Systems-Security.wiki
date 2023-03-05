@@ -180,4 +180,44 @@ wsrep_node_name="mariadb03"
 - save, close
 
 
+## Start up the Galera Cluster
+
+- Stop MariaDB on all nodes
+
+on u1,u2,u3
+
+`sudo systemctl stop mariadb`
+
+`sudo systemctl status mariadb`
+
+## Start up First Node
+
+- on u1
+
+`sudo galera_new_cluster`
+
+`mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
+
+## Start up the Second Node
+
+- on u2
+
+`systemctl start mariadb`
+
+`sudo systemctl status mariadb`
+
+`mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
+
+## Start up the Third Node
+
+- on u3
+
+`systemctl start mariadb`
+
+`sudo systemctl status mariadb`
+
+`mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"`
+
+## Verify Replication
+
 
