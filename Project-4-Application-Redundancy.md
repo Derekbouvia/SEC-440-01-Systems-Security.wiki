@@ -75,6 +75,8 @@ Disallow root login remotely? [Y/n] Y
 Remove test database and access to it? [Y/n] Y
 Reload privilege tables now? [Y/n] Y
 
+```
+
 - Repeat above steps on u2, u3
 
 ## Galera Cluster Configuration
