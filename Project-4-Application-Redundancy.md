@@ -220,4 +220,26 @@ on u1,u2,u3
 
 ## Verify Replication
 
+- Create a Database and Table on the First Node
+
+- on u1
+
+`mysql -u root -p`
+
+`CREATE DATABASE classdb;`
+
+`SHOW DATABASES;`
+
+`USE classdb;`
+
+`CREATE TABLE students (id int, name varchar(20), surname varchar(20));`
+
+`SHOW TABLES;`
+
+`INSERT INTO students VALUES (1,"vyom","patel");`
+
+`INSERT INTO students VALUES (2,"raj","shah");`
+
+`SELECT * FROM students;`
+
 
