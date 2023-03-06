@@ -295,4 +295,14 @@ https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-my
 
 - enter password
 
+## Installing HAProxy
+
+- on ha1 
+
+`sudo sed -i "s/ENABLED=0/ENABLED=1/" /etc/default/haproxy`
+
+`service haproxy`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/ha1snip.png)
+
 
