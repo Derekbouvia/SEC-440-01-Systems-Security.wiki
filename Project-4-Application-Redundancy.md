@@ -312,7 +312,8 @@ https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-my
 
 - Enter the following at the end of the haproxy.cfg file
 
-``` listen mysql-cluster
+``` 
+listen mysql-cluster
 bind *:3306
 mode tcp
 option mysql-check user haproxy_check
