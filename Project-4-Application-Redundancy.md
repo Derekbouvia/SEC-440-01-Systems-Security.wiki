@@ -322,3 +322,25 @@ server mysql-1 10.0.5.201:3306 check fall 3 rise 2
 server mysql-2 10.0.5.202:3306 check fall 3 rise 2
 server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 ``` 
+
+- Save, Exit
+
+## Start haproxy service
+
+`service haproxy start`
+
+`service haproxy status`
+
+## Use the mysql client to query HAProxy.
+
+`mysql -h 127.0.0.1 -u haproxy_root -p -e "SHOW DATABASES`
+
+## Testing Load Balancing and Failover
+
+- on ha1
+
+`mysql -h 127.0.0.1 -u haproxy_root -p -e "show variables like 'server_id'"`
+
+`mysql -h 127.0.0.1 -u haproxy_root -p -e "show variables like 'server_id'"`
+
+`mysql -h 127.0.0.1 -u haproxy_root -p -e "show variables like 'server_id'"`
