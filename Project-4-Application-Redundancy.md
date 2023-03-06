@@ -360,6 +360,6 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 ```
 for i in `seq 1 6`
 do
-mysql -h 127.0.0.1 -u haproxy_root -ppassword -e "show variables like 'server_id'"
+mysql -h 127.0.0.1 -u haproxy_root -password -e "show variables like 'server_id'"
 done
 ```
