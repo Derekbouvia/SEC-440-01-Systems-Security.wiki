@@ -306,3 +306,18 @@ https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-my
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/ha1snip.png)
 
 
+`sudo apt-get install mysql-client`
+
+`sudo nano /etc/haproxy/haproxy.cfg`
+
+- Enter the following at the end of the haproxy.cfg file
+
+``` listen mysql-cluster
+bind *:3306
+mode tcp
+option mysql-check user haproxy_check
+balance roundrobin
+server mysql-1 10.0.5.201:3306 check fall 3 rise 2
+server mysql-2 10.0.5.202:3306 check fall 3 rise 2
+server mysql-3 10.0.5.203:3306 check fall 3 rise 2
+``` 
