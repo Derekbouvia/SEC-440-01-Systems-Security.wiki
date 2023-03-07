@@ -1,0 +1,1 @@
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Availability%20and%20Redundancy%20Security%20Reflection.png)
