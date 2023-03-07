@@ -6,7 +6,7 @@
 
 -
 
-## Solution 1
+## Solution
 
 -
 
@@ -14,7 +14,7 @@
 
 - 
 
-## Solution 2
+## Solution
 
 -
 
@@ -22,6 +22,6 @@
 
 - 
 
-## Solution 3
+## Solution
 
 - 
