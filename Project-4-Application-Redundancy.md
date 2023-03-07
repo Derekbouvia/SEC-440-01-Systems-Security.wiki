@@ -325,7 +325,7 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 
 - Save, Exit
 
-## Start haproxy service
+## Restart/start haproxy service
 
 `service haproxy start`
 
