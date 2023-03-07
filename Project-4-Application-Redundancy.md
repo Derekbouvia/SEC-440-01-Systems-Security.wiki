@@ -281,6 +281,8 @@ on u1,u2,u3
 
 ## Set up haproxy
 
+https://phoenixnap.com/kb/how-to-create-mariadb-user-grant-privileges#:~:text=To%20create%20a%20new%20MariaDB,to%20a%20local%20MySQL%20server.
+
 https://severalnines.com/resources/whitepapers/mysql-load-balancing-with-haproxy/
 
 https://bobcares.com/blog/mysql-load-balancing-with-haproxy/
