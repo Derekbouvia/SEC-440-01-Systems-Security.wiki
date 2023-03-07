@@ -20,8 +20,8 @@
 
 ## Problem 3
 
-- 
+- VyOS Firewalla are allowing all traffic through currently.
 
 ## Solution
 
-- 
+- Creating specific zones like LAN-to-WAN, WAN-to-LAN, etc to segment the network and allow more custom traffic flow. Setting traffic to drop by default and then proceed to only allow essential traffic with resolve the issue.
