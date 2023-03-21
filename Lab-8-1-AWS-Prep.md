@@ -118,6 +118,8 @@ In the VPC list, select your default VPC for the Region.
 - It can take a few minutes for the instance to be ready so that you can connect to it. Check that your instance has passed its status checks; you can view this information in the Status Checks column.
 ## Submit Screenshot: Showing instance running in EC2 Console
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/instances.png)
+
 ## Step 4: Connect to your instance
 
 - There are several ways to connect to your Linux instance. For more information, see [Connect to your Linux instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstances.html)
