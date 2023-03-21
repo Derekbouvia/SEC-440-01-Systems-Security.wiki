@@ -77,7 +77,7 @@ In the VPC list, select your default VPC for the Region.
 - Choose Create security group.
 
 ## Submission: Screenshot showing security group created
-
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Security%20Group.png)
 
 ## Step 3: Launch an instance
 - You can launch a Linux instance using the AWS Management Console as described in the following procedure.
