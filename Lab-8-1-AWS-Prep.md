@@ -45,7 +45,7 @@ For more information, see [Amazon EC2 key pairs and Linux instances](https://doc
 .
 ## Submission: Screenshot of your console showing a key pair was created
 
-
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Keypaircreated.png)
 
 ## Step 2. Create a security group
 - Security groups act as a firewall for associated instances (think host-based firewall), controlling both inbound and outbound traffic at the instance level. You must add rules to a security group that enable you to connect to your instance using SSH. You can also add rules that allow inbound and outbound HTTP and HTTPS access from anywhere.
