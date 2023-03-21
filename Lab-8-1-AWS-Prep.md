@@ -135,6 +135,8 @@ You can't connect to your instance unless you launched it with a key pair for wh
 
 ## Submit: Screenshot showing successful connection
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/instanceconnect.png)
+
 ## Step 5: Clean up your instance
 
 - After you've finished with the instance that you created for this tutorial, you should clean up by terminating the instance. 
