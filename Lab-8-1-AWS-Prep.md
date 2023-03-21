@@ -160,3 +160,5 @@ You can't connect to your instance unless you launched it with a key pair for wh
 - Amazon EC2 shuts down and terminates your instance. After your instance is terminated, it remains visible on the console for a short while, and then the entry is deleted.
 
 ## Submit: Screenshot showing instance terminated in EC2 console
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Terminated%20Instance.png)
