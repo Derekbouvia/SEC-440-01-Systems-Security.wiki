@@ -155,7 +155,8 @@ wsrep_node_name="mariadb02"
 
 - The cnf needs to have the following added...
 
-``` [mysqld]
+``` 
+[mysqld]
 binlog_format=ROW
 default-storage-engine=innodb
 innodb_autoinc_lock_mode=2
