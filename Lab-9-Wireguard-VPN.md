@@ -188,4 +188,4 @@ Name your instance
 
 - AWS ubuntu
 
-- xubuntu-lan
+- xubuntu-lan ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard15.png)
