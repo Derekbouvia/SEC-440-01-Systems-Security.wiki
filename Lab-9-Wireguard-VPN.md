@@ -136,3 +136,15 @@ Name your instance
 `wg`
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard13.png)
+
+### Inbound Rules on AWS
+- Edit the security group you assigned to your ubuntu instance
+
+- Add Custom Inbound UDP rule to allow port 51900
+- Add ICMP Inbound Rule to allow (if it doesn’t exist already)
+- Go back to your AWS server, go to security group
+
+- In the navigation pane, choose Security Groups.
+- Select launch-wizard1
+- Select Actions, Select Edit Inbound Rules
+- Select Add rule, add the following 2 rules
