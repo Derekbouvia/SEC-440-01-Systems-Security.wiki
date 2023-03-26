@@ -130,3 +130,7 @@ Name your instance
 ### Configure aws-ubuntu-peer as a peer on xubuntu-lan
 - Add aws ubuntu's public key to xubuntu-lan
 - on xubuntu-lan paste the key in.
+
+`wg set wg0 peer [key] allowed-ips 10.0.101.1/32 endpoint ec2-3-83-9-174.compute-1.amazonaws.com:51900`
+
+`wg`
