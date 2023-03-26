@@ -103,6 +103,7 @@ Name your instance
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard10.png)
 
 - On xubuntu-lan
+
 `ip link add dev wg0 type wireguard`
 
 `ip address add dev wg0 10.0.101.2/24`
