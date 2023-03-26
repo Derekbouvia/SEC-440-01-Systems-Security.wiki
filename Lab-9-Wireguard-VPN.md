@@ -85,3 +85,17 @@ Name your instance
 - https://manpages.ubuntu.com/manpages/focal/man8/wg.8.html
 - https://www.wireguard.com/quickstart/
 - On AWS ubuntu
+
+`ip link add dev wg0 type wireguard`
+
+`ip address add dev wg0 10.0.101.1/24`
+`wg set wg0 private-key /etc/wireguard/private.key`
+
+`wg set wg0 listen-port 51900`
+
+`ip link set wg0 up`
+
+`wg`
+
+`ip a`
+
