@@ -127,3 +127,6 @@ Name your instance
 `wg`
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard12.png)
+### Configure aws-ubuntu-peer as a peer on xubuntu-lan
+- Add aws ubuntu's public key to xubuntu-lan
+- on xubuntu-lan paste the key in.
