@@ -21,3 +21,5 @@ Name your instance
 
 - Then Choose an Amazon Machine Image (AMI), select ubuntu free tier eligible
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard3.png)
+- On the Choose an Instance Type page, select the t2.micro instance type
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard4.png)
