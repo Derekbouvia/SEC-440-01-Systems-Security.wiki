@@ -27,3 +27,5 @@ Name your instance
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard5.png)
 - Network Settings: Go with default
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard6.png)
+- Choose Review and Launch the instance.
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard7.png)
