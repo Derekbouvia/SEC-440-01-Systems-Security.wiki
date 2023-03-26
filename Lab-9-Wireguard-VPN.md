@@ -48,3 +48,40 @@ Name your instance
 `ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-3-83-9-174.compute-1.amazonaws.com `
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard9.png)
+
+### Step 2: Wireguard VPN Installation and Configuration
+### Install wireguard on both aws ubuntu-peer and xubuntu-lan
+- On both aws ubuntu and xubuntu-lan, run the following commands
+
+`sudo apt-get update`
+ 
+`sudo apt-get install wireguard` 
+
+### Create Key Pairs
+- https://www.digitalocean.com/community/tutorials/how-to-set-up-wireguard-on-ubuntu-20-04
+
+- Create a wireguard keypair on both aws ubuntu-peer and xubuntu-lan
+
+- Tips:
+
+- Use sudo -i to do as route
+- Create them in the /etc/wireguard folder
+- Use the wg genkey and wg pubkey commands
+- On aws ubuntu peer and xubuntu-lan
+
+`sudo -i`
+
+`cd /etc`
+
+`cd wireguard`
+
+`wg genkey | sudo tee /etc/wireguard/private.key`
+
+`sudo chmod go= /etc/wireguard/private.key`
+
+`sudo cat /etc/wireguard/private.key | wg pubkey | sudo tee /etc/wireguard/public.key`
+
+### Wireguard Configuration
+- https://manpages.ubuntu.com/manpages/focal/man8/wg.8.html
+- https://www.wireguard.com/quickstart/
+- On AWS ubuntu
