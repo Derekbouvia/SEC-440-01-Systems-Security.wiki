@@ -25,3 +25,4 @@ Name your instance
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard4.png)
 - Select a key pair
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard5.png)
+- Network Settings: Go with default
