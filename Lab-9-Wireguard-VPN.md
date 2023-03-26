@@ -118,3 +118,6 @@ Name your instance
 
 `ip a`
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard11.png)
+### Configure xubuntu-lan as a peer on aws-ubuntu-peer
+- Add xubuntu-lan's public key to aws
+- on aws paste the key in.
