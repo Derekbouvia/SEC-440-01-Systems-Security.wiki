@@ -189,3 +189,12 @@ Name your instance
 - AWS ubuntu ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard17.png)
 
 - xubuntu-lan ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard15.png)
+
+### NOTE: If you stop working on the lab and come back to it later - your AWS Ubuntu server may have a new IP address.
+- Simply updating the peer address in wg0.conf on xubuntu-lan will work
+- “wg-quick up wg0” on both systems will re-establish the tunnel
+## Connectivity Test #1
+### SSH from AWS-Ubuntu to xubuntu-lan
+- On aws ubuntu
+
+`ssh champuser@10.0.101.2`
