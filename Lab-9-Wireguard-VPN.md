@@ -20,4 +20,4 @@ Name your instance
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard2.png)
 
 - Then Choose an Amazon Machine Image (AMI), select ubuntu free tier eligible
-
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard3.png)
