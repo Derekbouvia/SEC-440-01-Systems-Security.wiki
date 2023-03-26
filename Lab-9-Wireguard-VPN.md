@@ -176,3 +176,16 @@ Name your instance
 ~ Add the following line below endpoint
 
 `PersistentKeepAlive = 25`
+
+### Starting/stopping wireguard and showing status
+- on aws ubuntu and xubuntu-lan
+
+`wg-quick up wg0`
+
+`wg-quick down wg0`
+
+`wg show`
+
+- AWS ubuntu
+
+- xubuntu-lan
