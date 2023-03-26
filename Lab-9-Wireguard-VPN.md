@@ -12,3 +12,12 @@
 - The LAN system xubuntu-lan can access HTTP on port 8080 on the AWS ubuntu peer through the Wireguard tunnel 
 ## Build Procedures
 ### Step 1: AWS Ubuntu Peer 
+### Launch an Ubuntu 22.04 Free-Tier Instance
+- Open the Learner Lab Amazon EC2 console from your AWS Educate Learner Lab Canvas Course - and go to Services - EC2
+- From the console dashboard, choose Launch Instance.
+Name your instance
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard2.png)
+
+- Then Choose an Amazon Machine Image (AMI), select ubuntu free tier eligible
+
