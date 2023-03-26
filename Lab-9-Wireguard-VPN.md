@@ -99,3 +99,5 @@ Name your instance
 
 `ip a`
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard10.png)
+
