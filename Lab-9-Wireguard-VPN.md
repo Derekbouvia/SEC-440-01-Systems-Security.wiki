@@ -148,3 +148,4 @@ Name your instance
 - Select launch-wizard1
 - Select Actions, Select Edit Inbound Rules
 - Select Add rule, add the following 2 rules
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard14.png)
