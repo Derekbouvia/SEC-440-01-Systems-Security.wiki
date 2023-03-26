@@ -36,13 +36,13 @@ Name your instance
 - security group: launch-wizard-1
 - vpc: vpc-06192793c69077a10
 - subnet: subnet-025edfabfdb0b8e9c
-- ipv4 DNS: ec2-34-227-14-146.compute-1.amazonaws.com
+- ipv4 DNS: ec2-3-83-9-174.compute-1.amazonaws.com
 
 - Connect to AWS ubuntu using keys from xubuntu-lan
 
 - Go to xubuntu-lan, log into google drive and download keypair, move it to desktop
 - In xubuntu-lan, modify the permissions of the keypair file, then ssh into your AWS ubuntu instance using the ipv4 DNS address
 
-`chmod 400 Desktop/SEC440KeyPair.pem`
+`chmod 400 Desktop/SEC440KeyPair2.pem`
 
-`ssh -i Desktop/SEC440KeyPair.pem ubuntu@ec2-34-227-14-146.compute-1.amazonaws.com `
+`ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-3-83-9-174.compute-1.amazonaws.com `
