@@ -40,6 +40,7 @@ ipv4 DNS: ec2-54-236-16-89.compute-1.amazonaws.com
 
 - Go to xubuntu-lan, log into google drive and download keypair, move it to desktop
 - In xubuntu-lan, modify the permissions of the keypair file, then ssh into your AWS ubuntu instance using the ipv4 DNS address
+
 `chmod 400 Desktop/SEC440KeyPair2.pem`
 
 `ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-18-205-116-64.compute-1.amazonaws.com `
