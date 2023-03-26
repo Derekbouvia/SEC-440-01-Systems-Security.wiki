@@ -46,3 +46,5 @@ Name your instance
 `chmod 400 Desktop/SEC440KeyPair2.pem`
 
 `ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-3-83-9-174.compute-1.amazonaws.com `
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard9.png)
