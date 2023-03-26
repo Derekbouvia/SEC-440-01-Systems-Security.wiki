@@ -30,3 +30,16 @@ Name your instance
 - Choose Review and Launch the instance.
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard7.png)
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard8.png)
+- Parameters:
+
+security group: launch-wizard-1
+vpc: vpc-04c183c56129a43a2
+subnet: subnet-0691b54d65bd81d30
+ipv4 DNS: ec2-54-236-16-89.compute-1.amazonaws.com
+- Connect to AWS ubuntu using keys from xubuntu-lan
+
+- Go to xubuntu-lan, log into google drive and download keypair, move it to desktop
+- In xubuntu-lan, modify the permissions of the keypair file, then ssh into your AWS ubuntu instance using the ipv4 DNS address
+`chmod 400 Desktop/SEC440KeyPair2.pem`
+
+`ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-18-205-116-64.compute-1.amazonaws.com `
