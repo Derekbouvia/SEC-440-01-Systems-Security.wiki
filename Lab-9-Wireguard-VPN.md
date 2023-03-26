@@ -34,9 +34,9 @@ Name your instance
 - Parameters:
 
 - security group: launch-wizard-1
-- vpc: vpc-04c183c56129a43a2
-- subnet: subnet-0691b54d65bd81d30
-- ipv4 DNS: ec2-54-236-16-89.compute-1.amazonaws.com
+- vpc: vpc-06192793c69077a10
+- subnet: subnet-025edfabfdb0b8e9c
+- ipv4 DNS: ec2-18-205-116-64.compute-1.amazonaws.com
 
 - Connect to AWS ubuntu using keys from xubuntu-lan
 
