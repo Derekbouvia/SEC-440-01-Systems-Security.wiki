@@ -186,6 +186,6 @@ Name your instance
 
 `wg show`
 
-- AWS ubuntu
+- AWS ubuntu ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard17.png)
 
 - xubuntu-lan ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard15.png)
