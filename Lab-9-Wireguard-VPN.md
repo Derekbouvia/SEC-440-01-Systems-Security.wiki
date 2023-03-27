@@ -190,9 +190,11 @@ Name your instance
 
 `wg show`
 
-- AWS ubuntu ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard17.png)
+- AWS ubuntu 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard23.png)
 
-- xubuntu-lan ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard15.png)
+- xubuntu-lan 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard24.png)
 
 ### NOTE: If you stop working on the lab and come back to it later - your AWS Ubuntu server may have a new IP address.
 - Simply updating the peer address in wg0.conf on xubuntu-lan will work
