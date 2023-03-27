@@ -273,6 +273,7 @@ Name your instance
 `sudo nano wg0.conf`
 
 ~ Edit Allowed IPs line, add ", 10.0.5.0/24" to the end`
+
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard28.png)
 
 - Go back into the wg0.conf file on aws, and in the interfaces section 
