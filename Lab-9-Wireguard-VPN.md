@@ -275,8 +275,27 @@ Name your instance
 ~ Edit Allowed IPs line, add ", 10.0.5.0/24" to the end`
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard28.png)
 
-- Go back into the wg0.conf file on aws, and in the interfaces section add sudo nano wg0.conf
+- Go back into the wg0.conf file on aws, and in the interfaces section 
+
+`sudo nano wg0.conf`
 
 ```PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE 
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE 
 ```
+On xubuntu-lan sudo nano wg0.conf
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE 
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE 
+
+Next, turn on forwarding on both xubuntu-wan and aws-ubuntu
+
+`sysctl -w net.ipv4.ip_forward=1`
+
+`sysctl -p`
+
+## Connectivity Test #3
+-From AWS-Ubuntu - curl to a web server inside the SEC-440 network
+
+`curl http://10.0.5.100`
+
+- DELIVERABLE3
