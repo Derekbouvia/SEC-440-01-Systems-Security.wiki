@@ -133,7 +133,7 @@ Name your instance
 - Add aws ubuntu's public key to xubuntu-lan
 - on xubuntu-lan paste the key in.
 
-`wg set wg0 peer [key] allowed-ips 10.0.101.1/32 endpoint ec2-3-83-9-174.compute-1.amazonaws.com:51900`
+`wg set wg0 peer [key] allowed-ips 10.0.101.1/32 endpoint ec2-3-88-191-56.compute-1.amazonaws.com:51900`
 
 `wg`
 
@@ -147,10 +147,12 @@ Name your instance
 - Go back to your AWS server, go to security group
 
 - In the navigation pane, choose Security Groups.
-- Select launch-wizard1
+- Select launch-wizard6
 - Select Actions, Select Edit Inbound Rules
 - Select Add rule, add the following 2 rules
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard14.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard22.png)
+
 ### Save Configurations on aws and xubuntu-lan
 - On aws ubuntu and xubuntu-lan
 
