@@ -300,3 +300,29 @@ Next, turn on forwarding on both xubuntu-wan and aws-ubuntu
 `curl http://10.0.5.100`
 
 - DELIVERABLE3
+
+
+
+
+
+
+# IF AWS IP changes 
+ - In xubuntu-lan in the aws terminal, re-ssh into aws ubuntu using the new ip address
+
+`ssh -i Desktop/SEC440KeyPair2.pem ubuntu@"ipaddress`
+
+- You will also need to update the peer address in wg0.conf on xubuntu-lan
+- On xubuntu-lan terminal
+- On xubuntu-lan
+
+`sudo nano wg0.conf`
+
+~ Change the following line: Endpoint = "whatever new ip is"
+
+- on aws ubuntu and xubuntu-lan, do a wg-quick up wg0 on both systems to re-establish the tunnel
+
+`wg-quick up wg0`
+
+`wg-quick down wg0`
+
+`wg show`
