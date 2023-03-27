@@ -204,3 +204,41 @@ Name your instance
 - On aws ubuntu
 
 `ssh champuser@10.0.101.2`
+
+- DELIVERABLE 1:
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard25.png)
+
+## Step 3: Configure Apache on AWS-Ubuntu
+- Install and configure apache on AWS-Ubuntu and have it listen on port 8080
+- Install service (called apache2)
+- Once installed, create a new /var/www/html/index.html file. Can just be a text file that includes your name and SEC-440 Wireguard Lab. Make sure file is readable by everyone
+- Update apache config to listen on port 8080 instead of 80 (tip /etc/apache2/ports.conf)
+- Start the apache2 service and make sure you can access the page locally (e.g. with curl)
+- On aws ubuntu
+
+`apt-get install apache2`
+`cd /var/www/html/`
+`mv index.html index.txt`
+`nano index.html`
+
+~Add the following text
+
+`Derek SEC-440 Wireguard`
+
+~save and exit
+
+`chmod 644 index.html`
+
+`ls -l`
+
+- Update apache config to listen on port 8080 instead of 80 (tip /etc/apache2/ports.conf)
+- Start the apache2 service and make sure you can access the page locally (e.g. with curl)
+- On aws-ubuntu
+
+`cd /etc/apache2`
+
+`sudo nano ports.conf`
+
+~ change Listen 80 to Listen 8080
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard26.png)
