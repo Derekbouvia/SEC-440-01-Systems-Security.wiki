@@ -242,3 +242,35 @@ Name your instance
 ~ change Listen 80 to Listen 8080
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard26.png)
+
+- Save and exit
+- Still in aws ubuntu terminal
+
+`sudo systemctl restart apache2`
+
+`sudo systemctl status apache2`
+
+- In xubuntu-lan terminal, run the following command
+
+`curl http://10.0.101.1:8080`
+
+- DELIVERABLE 2
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard27.png)
+
+## Step 4: AWS-Ubuntu to web via xubuntu-lan forwarding
+- Configuration tips
+
+- on aws, edit wg0.conf to include another (don’t remove the 10.0.101.2/32) allowed IP network (either 10.0.6.0/24 or 10.0.5.0/24 - depending on where the SEC-440 net web server is located)
+- on xubuntu-lan and aws-ubuntu you need to create “post up” and “post down” rules in your wg0.conf
+- These are iptables rules that allow the server to forward packets with Postrouting NAT (basically NAT’ing for the internal network.
+- On aws-ubuntu terminal
+
+`sudo -i`
+
+`cd /etc/wireguard`
+
+`sudo nano wg0.conf`
+
+~ Edit Allowed IPs line, add ", 10.0.5.0/24" to the end`
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard28.png)
