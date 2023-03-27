@@ -306,7 +306,7 @@ Next, turn on forwarding on both xubuntu-wan and aws-ubuntu
 
 
 
-# IF AWS IP changes 
+# ***IF AWS IP changes 
  - In xubuntu-lan in the aws terminal, re-ssh into aws ubuntu using the new ip address
 
 `ssh -i Desktop/SEC440KeyPair2.pem ubuntu@"ipaddress`
