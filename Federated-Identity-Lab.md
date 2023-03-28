@@ -17,3 +17,8 @@ Step 5: Clone and update the Flask app to an AWS EC2 instance - and configure to
 Step 6: Tech Journal and Reflection
 
 ## Step 1 -Create OAuth “Test” App in Github
+
+- Under Settings->Developer Settings,-> OAuth Application, click register a new applicatiobn, create an OAUTH application in Github which will generate
+- A client ID (this is public)
+- A client Secret (guard this like a private key)
+- You will need to specify the Home Page and Callback URL of your application similar to the screenshot below
