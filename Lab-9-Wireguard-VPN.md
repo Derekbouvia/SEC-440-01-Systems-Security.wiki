@@ -192,7 +192,8 @@ Name your instance
 `wg show`
 
 - AWS ubuntu 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/6.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/10.png)
 
 - xubuntu-lan 
 
