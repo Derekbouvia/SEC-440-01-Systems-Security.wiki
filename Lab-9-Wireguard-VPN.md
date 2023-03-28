@@ -33,10 +33,10 @@ Name your instance
 
 - Parameters:
 
-- security group: launch-wizard-1
+- security group: launch-wizard-7
 - vpc: vpc-06192793c69077a10
 - subnet: subnet-025edfabfdb0b8e9c
-- ipv4 DNS: ec2-3-88-191-56.compute-1.amazonaws.com
+- ipv4 DNS: ec2-3-83-151-237.compute-1.amazonaws.com
 
 - Connect to AWS ubuntu using keys from xubuntu-lan
 
@@ -45,7 +45,7 @@ Name your instance
 
 `chmod 400 Desktop/SEC440KeyPair2.pem`
 
-`ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-3-88-191-56.compute-1.amazonaws.com`
+`ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-3-83-151-237.compute-1.amazonaws.com`
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard9.png)
 
@@ -133,7 +133,7 @@ Name your instance
 - Add aws ubuntu's public key to xubuntu-lan
 - on xubuntu-lan paste the key in.
 
-`wg set wg0 peer [key] allowed-ips 10.0.101.1/32 endpoint ec2-3-88-191-56.compute-1.amazonaws.com:51900`
+`wg set wg0 peer [key] allowed-ips 10.0.101.1/32 endpoint ec2-3-83-151-237.compute-1.amazonaws.com:51900`
 
 `wg`
 
