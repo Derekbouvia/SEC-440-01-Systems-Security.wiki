@@ -43,7 +43,8 @@ Step 6: Tech Journal and Reflection
 - Mkdir oauthlab and cd to that directory
 - Create a creds.json file
 
-```{
+```
+{
     "client_id":"potato",
     "client_secret":"carrot",
     "authorization_base_url":"https://github.com/login/oauth/authorize",
