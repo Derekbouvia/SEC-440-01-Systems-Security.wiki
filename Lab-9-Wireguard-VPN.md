@@ -47,7 +47,7 @@ Name your instance
 
 `ssh -i Desktop/SEC440KeyPair2.pem ubuntu@ec2-3-83-151-237.compute-1.amazonaws.com`
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard9.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/1.png)
 
 ### Step 2: Wireguard VPN Installation and Configuration
 ### Install wireguard on both aws ubuntu-peer and xubuntu-lan
@@ -100,7 +100,7 @@ Name your instance
 
 `ip a`
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard18.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/2.png)
 
 - On xubuntu-lan
 
@@ -117,7 +117,8 @@ Name your instance
 `wg`
 
 `ip a`
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard19.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/3.png)
 
 ### Configure xubuntu-lan as a peer on aws-ubuntu-peer
 - Add xubuntu-lan's public key to aws
@@ -127,7 +128,7 @@ Name your instance
 
 `wg`
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard20.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/4.png)
 
 ### Configure aws-ubuntu-peer as a peer on xubuntu-lan
 - Add aws ubuntu's public key to xubuntu-lan
@@ -137,7 +138,7 @@ Name your instance
 
 `wg`
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard21.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/5.png)
 
 ### Inbound Rules on AWS
 - Edit the security group you assigned to your ubuntu instance
@@ -191,7 +192,7 @@ Name your instance
 `wg show`
 
 - AWS ubuntu 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard23.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/6.png)
 
 - xubuntu-lan 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard24.png)
@@ -206,7 +207,7 @@ Name your instance
 `ssh champuser@10.0.101.2`
 
 - DELIVERABLE 1:
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard25.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/7.png)
 
 ## Step 3: Configure Apache on AWS-Ubuntu
 - Install and configure apache on AWS-Ubuntu and have it listen on port 8080
@@ -241,7 +242,7 @@ Name your instance
 
 ~ change Listen 80 to Listen 8080
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/Wireguard26.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/8.png)
 
 - Save and exit
 - Still in aws ubuntu terminal
@@ -301,7 +302,7 @@ Next, turn on forwarding on both xubuntu-wan and aws-ubuntu
 
 - DELIVERABLE3
 
-
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/12.png)
 
 
 
