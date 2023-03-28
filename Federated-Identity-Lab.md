@@ -2,7 +2,7 @@
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/fed1.PNG)
 
-- Overview of Steps for the Lab
+## Overview of Steps for the Lab
 
 Step 1: Create an OAuth “test” app on Github
 
