@@ -54,3 +54,31 @@ Step 6: Tech Journal and Reflection
 
 * Replace potato with the client id from the oauth Test app
 * Replace carrot with the client secret generated from the oauth Test app
+
+*  Create your webapp.py file
+- Copy [Flask Web App Code](https://requests-oauthlib.readthedocs.io/en/latest/examples/real_world_example.html#real-example) to a file called webapp.py
+- Some customizations:
+- Have it “import json”
+- Have it read in creds.json
+
+`fileObject = open("creds.json", "r")
+`
+
+`jsoncontent = fileObject.read()
+`
+
+`creds = json.loads(jsoncontent)` 
+
+- Change variables to use values from json file. E.g:
+client_id = creds['client_id']
+- Change last block to use SSL
+```
+if __name__ == "__main__":
+    # This allows us to use a plain HTTP callback
+    os.environ['OAUTHLIB_INSECURE_TRANSPORT'] = "1"
+
+
+    app.secret_key = os.urandom(24)
+    # app.run(debug=True)
+    app.run(ssl_context="adhoc")
+```
