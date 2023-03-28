@@ -22,3 +22,4 @@ Step 6: Tech Journal and Reflection
 - A client ID (this is public)
 - A client Secret (guard this like a private key)
 - You will need to specify the Home Page and Callback URL of your application similar to the screenshot below
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/fed2.PNG)
