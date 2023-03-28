@@ -138,7 +138,6 @@ Name your instance
 
 `wg`
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/5.png)
 
 ### Inbound Rules on AWS
 - Edit the security group you assigned to your ubuntu instance
