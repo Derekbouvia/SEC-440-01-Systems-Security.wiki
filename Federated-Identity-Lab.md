@@ -23,3 +23,33 @@ Step 6: Tech Journal and Reflection
 - A client Secret (guard this like a private key)
 - You will need to specify the Home Page and Callback URL of your application similar to the screenshot below
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/fed2.PNG)
+
+## Step 2: Get your Test environment up and running.
+- Create a Flask web app to run under python3's “venv” module
+
+- The web app source [code](https://requests-oauthlib.readthedocs.io/en/latest/examples/real_world_example.html#real-example) works, but you are going to need to adjust it so that sensitive data is not mixed with your source code and that the application runs over tls (self signed is just fine). See the demo for specific guidance.
+
+- 1.Install necessary packages:
+
+`apt install python3-pip build-essential libffi-dev python3-dev python3-setuptools libssl-dev`
+
+`apt install python3.10-venv`
+
+- Use pip to install python package virtualenv
+
+`pip3 install virtualenvwrapper`
+
+- Customize the Flask app
+- Mkdir oauthlab and cd to that directory
+- Create a creds.json file
+
+```{
+    "client_id":"potato",
+    "client_secret":"carrot",
+    "authorization_base_url":"https://github.com/login/oauth/authorize",
+    "token_url":"https://github.com/login/oauth/access_token"
+}
+```
+
+* Replace potato with the client id from the oauth Test app
+* Replace carrot with the client secret generated from the oauth Test app
