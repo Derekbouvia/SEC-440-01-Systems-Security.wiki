@@ -378,5 +378,54 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p43.png)
 
+## Creating a php web app that connects to a remote mysql database
+- on xubuntu-lan ssh to web01
 
+`ssh root@10.0.5.100`
 
+`cd /var/www/html`
+
+- https://www.taniarascia.com/create-a-simple-database-app-connecting-to-mysql-with-php/
+## Build a PHP & MySQL CRUD Database App From Scratch
+### Step 1: Building the front end
+
+### Index page and template partials
+
+- Run the following commands
+
+`mkdir public`
+
+`cd public`
+
+`sudo nano index.php`
+
+- in index.php, enter the following (filepath: /var/www/html/public/index.php)
+
+```
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Simple Database App</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <h1>Simple Database App</h1>
+
+    <ul>
+      <li>
+        <a href="create.php"><strong>Create</strong></a> - add a user
+      </li>
+      <li>
+        <a href="read.php"><strong>Read</strong></a> - find a user
+      </li>
+    </ul>
+  </body>
+</html>
+```
+- Navigate to ```10.0.5.100/public/index.php
