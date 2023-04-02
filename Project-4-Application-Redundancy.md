@@ -573,4 +573,107 @@ label {
 
 ```
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p46.png)
+
+## Step 2: Initializing the database
+- Next run the following commands
+
+`cd ../../`
+
+`mkdir data`
+
+`cd data`
+
+`sudo nano init.sql`
+
+- in init.sql, enter the following (filepath: /var/www/html/data/init.sql)
+
+```
+
+CREATE DATABASE test1;
+
+  use test1;
+
+  CREATE TABLE users (
+    id INT(11) UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    firstname VARCHAR(30) NOT NULL,
+    lastname VARCHAR(30) NOT NULL,
+    email VARCHAR(50) NOT NULL,
+    age INT(3),
+    location VARCHAR(50),
+    date TIMESTAMP
+  );
+
+```
+
+### Using PDO to connect to a database
+- Next run the following commands
+
+`cd ../`
+
+`sudo nano install.php`
+
+- in install.php, enter the following (filepath: /var/www/html/install.php)
+
+$connection = new PDO("mysql:host=$host", $username, $password, $options);
+
+- Next run the following commands
+
+`cd ../`
+
+`sudo nano config.php`
+
+- in config.php, enter the following (filepath: /var/www/html/config.php)
+
+```
+
+<?php
+
+/**
+  * Configuration for database connection
+  *
+  */
+
+$host       = "localhost";
+$username   = "root";
+$password   = "";
+$dbname     = "test1";
+$dsn        = "mysql:host=$host;dbname=$dbname";
+$options    = array(
+                PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION
+              );
+
+```
+
+- Next run the following commands
+
+`cd ../`
+
+`sudo nano install.php`
+
+- in install.php, enter the following (filepath: /var/www/html/install.php) (you may need to delete some code already in the file)
+
+```
+
+<?php
+
+/**
+  * Open a connection via PDO to create a
+  * new database and table with structure.
+  *
+  */
+
+require "config.php";
+
+try {
+  $connection = new PDO("mysql:host=$host", $username, $password, $options);
+  $sql = file_get_contents("data/init.sql");
+  $connection->exec($sql);
+
+  echo "Database and table users created successfully.";
+} catch(PDOException $error) {
+  echo $sql . "<br>" . $error->getMessage();
+}
+
+```
 
