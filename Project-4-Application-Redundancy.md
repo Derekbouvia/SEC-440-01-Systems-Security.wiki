@@ -677,3 +677,4 @@ try {
 
 ```
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p48.png)
