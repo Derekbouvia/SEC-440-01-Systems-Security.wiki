@@ -494,3 +494,54 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 <?php include "templates/footer.php"; ?>
 
 ```
+### Add a new user page
+
+- Next run the following commands
+
+`sudo nano create.php`
+
+- in create.php, enter the following (filepath: /var/www/html/public/create.php)
+
+```
+
+<?php include "templates/header.php"; ?><h2>Add a user</h2>
+
+    <form method="post">
+    	<label for="firstname">First Name</label>
+    	<input type="text" name="firstname" id="firstname">
+    	<label for="lastname">Last Name</label>
+    	<input type="text" name="lastname" id="lastname">
+    	<label for="email">Email Address</label>
+    	<input type="text" name="email" id="email">
+    	<label for="age">Age</label>
+    	<input type="text" name="age" id="age">
+    	<label for="location">Location</label>
+    	<input type="text" name="location" id="location">
+    	<input type="submit" name="submit" value="Submit">
+    </form>
+
+    <a href="index.php">Back to home</a>
+
+    <?php include "templates/footer.php"; ?>
+
+```
+
+- Next run the following commands
+
+`mkdir css`
+
+`cd css`
+
+`sudo nano style.css`
+
+- in style.css, enter the following (filepath: /var/www/html/public/css/style.css)
+
+```
+label {
+  display: block;
+  margin: 5px 0;
+}
+
+```
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p45.png)
