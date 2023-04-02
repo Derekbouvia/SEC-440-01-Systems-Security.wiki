@@ -329,41 +329,54 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 
 - Save, Exit
 
+- On u1, u2, and u3
+
+`ss tulpn`
+
+`cd /etc/mysql`
+
+`ls`
+
+`grep -H "127.0.0.1" */*`
+
+`sudo nano mariadb.conf.d/50-server.cnf`
+
+- change bind address to 0.0.0.0
+- save and exit the file
+
+`sudo systemctl restart mysql`
+
 ## Restart/start haproxy service
 
-`service haproxy start`
+`sudo service haproxy start`
 
 `service haproxy status`
 
+`reboot`
+
 ## Use the mysql client to query HAProxy.
 
-`mysql -h 127.0.0.1 -u haproxy_root -p -e "SHOW DATABASES`
+`mysql -h 0.0.0.0 -u haproxy_check -e "SHOW DATABASES`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p41.png)
 
 ## Testing Load Balancing and Failover
 
-- on ha1
+- on ha1 and ha2
 
-`mysql -h 127.0.0.1 -u haproxy_root -p -e "show variables like 'server_id'"`
+`mysql -h 0.0.0.0 -u haproxy_check -e "show variables like 'hostname'"`
 
-`mysql -h 127.0.0.1 -u haproxy_root -p -e "show variables like 'server_id'"`
+`mysql -h 0.0.0.0 -u haproxy_check -e "show variables like 'hostname'"`
 
-`mysql -h 127.0.0.1 -u haproxy_root -p -e "show variables like 'server_id'"`
+`mysql -h 0.0.0.0 -u haproxy_check -e "show variables like 'hostname'"`
 
-- on ha1
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p42.png)
 
-`nano /etc/haproxy/haproxy.cfg`
+## mysql on web01
 
-`server mariadb02 10.0.5.202:3306 check weight 2`
+- Tested the command on web01
 
-- Save, exit
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p43.png)
 
-`service haproxy reload`
 
-- Query for the server_id multiple times.
 
-```
-for i in `seq 1 6`
-do
-mysql -h 127.0.0.1 -u haproxy_root -password -e "show variables like 'server_id'"
-done
-```
