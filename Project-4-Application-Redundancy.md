@@ -429,3 +429,4 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 </html>
 ```
 - Navigate to ```10.0.5.100/public/index.php
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p44.png)
