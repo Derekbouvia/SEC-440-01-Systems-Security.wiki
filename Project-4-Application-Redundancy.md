@@ -459,3 +459,38 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
   </body>
 </html>
 ```
+
+- Next run the following commands
+
+`sudo nano footer.php`
+
+- in footer.php, enter the following (filepath: /var/www/html/public/templates/footer.php)
+
+```
+</body>
+</html>
+```
+
+- Next run the following commands
+
+`cd ../`
+
+`sudo nano index.php`
+
+- in index.php, enter the following (filepath: /var/www/html/public/index.php)
+
+```
+<?php include "templates/header.php"; ?>
+
+<ul>
+  <li>
+    <a href="create.php"><strong>Create</strong></a> - add a user
+  </li>
+  <li>
+    <a href="read.php"><strong>Read</strong></a> - find a user
+  </li>
+</ul>
+
+<?php include "templates/footer.php"; ?>
+
+```
