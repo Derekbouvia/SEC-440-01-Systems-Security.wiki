@@ -430,3 +430,32 @@ server mysql-3 10.0.5.203:3306 check fall 3 rise 2
 ```
 - Navigate to ```10.0.5.100/public/index.php
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/p44.png)
+
+- Next run the following commands
+
+`mkdir templates`
+
+`cd templates`
+
+`sudo nano header.php`
+
+- in header.php, enter the following (filepath: /var/www/html/public/templates/header.php)
+
+```
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Simple Database App</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <h1>Simple Database App</h1>
+  </body>
+</html>
+```
