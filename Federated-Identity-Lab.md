@@ -56,6 +56,7 @@ Step 6: Tech Journal and Reflection
 * Replace carrot with the client secret generated from the oauth Test app
 
 *  Create your webapp.py file
+
 `sudo nano webapp.py`
 
 - Copy [Flask Web App Code](https://requests-oauthlib.readthedocs.io/en/latest/examples/real_world_example.html#real-example) to a file called webapp.py
