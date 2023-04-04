@@ -125,7 +125,7 @@ source venv/bin/activate
 ```
 pip3 install Flask
 pip3 install pyOpenSSL
-pip3 install requests_oathlib
+pip3 install requests_oauthlib
 
 ```
 
