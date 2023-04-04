@@ -92,7 +92,6 @@ client_secret = creds['client_secret"]
 
 ```
   * Change last block to use SSL
-```
 
 ```
 
