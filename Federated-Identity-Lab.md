@@ -41,7 +41,18 @@ Step 6: Tech Journal and Reflection
 
 - Customize the Flask app
 - Mkdir oauthlab and cd to that directory
-- Create a creds.json file
+- In terminal enter the following commands
+
+`mkdir oauthlab`
+
+`cd oauthlab`
+
+- Create a creds.json file and copy the code below inside
+In terminal enter the following commands
+
+`sudo nano creds.json`
+
+- Enter the follow code in the creds.json file
 
 ```
 {
