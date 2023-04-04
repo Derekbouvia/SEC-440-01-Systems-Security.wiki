@@ -81,6 +81,9 @@ client_secret = creds['client_secret"]
 
 ```
   * Change last block to use SSL
+```
+
+```
 
 if __name__ == "__main__":
     # This allows us to use a plain HTTP callback
@@ -89,15 +92,33 @@ if __name__ == "__main__":
     app.secret_key = os.urandom(24)
     # app.run(debug=True)
     app.run(ssl_context="adhoc")
-Create and use virtual environment
-Enter the following commands into the terminal
+
+```
+
+- Create and use virtual environment
+
+- Enter the following commands into the terminal
+
+```
+
 python3 -m venv venv
 source venv/bin/activate
-Install wheel using pip
-pip3 install wheel
-Install requirements
+
+```
+
+- Install wheel using pip
+
+`pip3 install wheel`
+
+* Install requirements
+
+```
 pip3 install Flask
 pip3 install pyOpenSSL
 pip3 install requests_oathlib
-Run the app:
-python3 webapp.py
+
+```
+
+- Run the app:
+
+`python3 webapp.py`
