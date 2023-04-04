@@ -132,3 +132,8 @@ pip3 install requests_oauthlib
 - Run the app:
 
 `python3 webapp.py`
+
+- Open local Firefox and browse to https://127.0.0.1:5000/
+- Should see the JSON content of the users github profile!
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/OAUTH1.PNG)
