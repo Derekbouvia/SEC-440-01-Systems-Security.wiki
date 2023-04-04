@@ -51,21 +51,37 @@ Step 6: Tech Journal and Reflection
     "token_url":"https://github.com/login/oauth/access_token"
 }
 ```
+
 * Replace potato with the client id from the oauth Test app
+
 * Replace carrot with the client secret generated from the oauth Test app
-Create your webapp.py file
-sudo nano webapp.py
+
+
+- Create your webapp.py file
+
+`sudo nano webapp.py`
+
 * Copy [Flask Web App Code](https://requests-oauthlib.readthedocs.io/en/latest/examples/real_world_example.html#real-example) to a file called webapp.py
+
 * Some customizations:
   * Have it “import json”
   * Have it read in creds.json
+
+```
 fileObject = open("creds.json", "r")
 jsoncontent = fileObject.read()
 creds = json.loads(jsoncontent) 
+```
+
   * Change variables to use values from json file. E.g:
+```
+
 client_id = creds['client_id']
 client_secret = creds['client_secret"]
+
+```
   * Change last block to use SSL
+
 if __name__ == "__main__":
     # This allows us to use a plain HTTP callback
     os.environ['OAUTHLIB_INSECURE_TRANSPORT'] = "1"
