@@ -137,3 +137,22 @@ pip3 install requests_oauthlib
 - Should see the JSON content of the users github profile!
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/OAUTH1.PNG)
+
+## Step 3: Monitor the OAuth Process
+Using Firefox and the Web Developer/Network Tool, capture all the client requests to your application and Oauth Provider. Refer to this for the Analysis deliverables below.
+
+- Open firefox, and open tools, web developer tools redo, select network, select the settings wheel and select persist logs, then go back to terminal and rerun the python3 webapp.py command, open the https://127.0.0.1:5000 link
+
+This is what happens when you first log in
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL2.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL3.png)
+
+# Analysis (DO DELIVERABLE 2 FIRST)
+## Deliverable 1. Find the initial communication with your application running on https://127.0.0.1:5000/. Note the redirect to github.com. Provide a screenshot similar to the one below that shows the first communication with github.
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL4.png)
+
+## Deliverable 2. Provide a screenshot showing a preview of the response from the first successful request (Code 200) to github similar to the one below.
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL1.png)
