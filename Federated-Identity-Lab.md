@@ -208,7 +208,7 @@ Upload your webapp.py and requirements file to github
 - A client Secret (guard this like a private key)
 - You will need to specify the Home Page and Callback URL of your application similar to the screenshot below
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL11.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FILProd1.png)
 - After you create the Prod app, select create a client secret
 
 ## Step 5: Port and Configure your Webapp to EC2
