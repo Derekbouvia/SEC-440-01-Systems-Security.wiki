@@ -179,7 +179,7 @@ Look at the request and document your findings.
 
 - Click on the authorize message found earlier and look at the headers
 
-![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL7.png)
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL12.png)
 
 ## Deliverable 5. Find the successful GET to the github profile and display a preview that shows your github name
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL8.png)
