@@ -216,3 +216,9 @@ Upload your webapp.py and requirements file to github
 - To connect to your instance, click on your instance id, click connect, and click connect again
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL13.png)
+
+## Reflection
+
+- For most of this lab i thought things went pretty smoothly until the end where I kept getting a failed to connect to instance.
+I was getting the error "Access denied by EC2 Instance Connect. Either your AWS credentials are not valid or you do not have access to the EC2 instance."
+I was able to ssh into the box but that was it and Couldn't figure out what the issue was.
