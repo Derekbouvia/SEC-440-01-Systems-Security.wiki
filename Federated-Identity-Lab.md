@@ -214,3 +214,5 @@ Upload your webapp.py and requirements file to github
 ## Step 5: Port and Configure your Webapp to EC2
 
 - To connect to your instance, click on your instance id, click connect, and click connect again
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL13.png)
