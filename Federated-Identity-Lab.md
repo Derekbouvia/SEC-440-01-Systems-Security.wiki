@@ -183,3 +183,13 @@ Look at the request and document your findings.
 
 ## Deliverable 5. Find the successful GET to the github profile and display a preview that shows your github name
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL8.png)
+
+## Deliverable 6. Upload your application to git, make sure your credentials are not uploaded. 
+
+- Provide a screenshot that shows your src directory and a listing of your .gitignore file similar to the one below
+- To do this enter the following commands in an xubuntu-lan terminal
+
+`pip3 freeze > requirements.txt`
+
+Upload your webapp.py and requirements file to github
+
