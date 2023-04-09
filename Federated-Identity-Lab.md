@@ -197,3 +197,5 @@ Upload your webapp.py and requirements file to github
 
 ## Step 4: Create OAuth “Prod App” for AWS EC2 Instance
 - Create a new Ubuntu 22.04 LTS instance on AWS using the AWS Academy Learner Lab. Create or edit the associated EC2 Security group such that tcp/5000 is allowed through
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL10.png)
