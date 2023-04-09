@@ -165,3 +165,12 @@ This is what happens when you first log in
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL5.png)
 
+Look at the request and document your findings.
+
+## Deliverable 4. Hunt down the response to:
+
+[https://github.com/login/oauth/authorize?client_id=YOURCLIENTID&response_type=code&state=YOURSTAT]
+
+(https://github.com/login/oauth/authorize?client_id=b25afc5e15409aa4c446&response_type=code&state=CzKIUeOT9isuRVOxUSOHvnbCBqVVKA)E. Take a screenshot of the authorization code similar to the one below
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL6.png)
