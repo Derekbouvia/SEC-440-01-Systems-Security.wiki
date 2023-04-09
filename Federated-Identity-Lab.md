@@ -156,3 +156,12 @@ This is what happens when you first log in
 ## Deliverable 2. Provide a screenshot showing a preview of the response from the first successful request (Code 200) to github similar to the one below.
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL1.png)
+
+## Deliverable 3. Find the following Post Request and examine the Request parameters. - - What did you find? (No screenshots please)
+
+- Password in plain site
+
+- Log in and find the post request below
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/FIL5.png)
+
