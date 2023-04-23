@@ -158,3 +158,12 @@ Create a named Domain Admin and a named Domain User
 # LAB - Windows Admin Center
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC18.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC19.png)
+
+- On FS01
+
+- Open server manager -> click 'Get more info at aka.ms/WindowsAdminCenter
+
+- From here click Download Windows Admin Center Link
+
