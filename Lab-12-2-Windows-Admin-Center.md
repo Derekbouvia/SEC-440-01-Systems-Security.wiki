@@ -56,3 +56,26 @@
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC5.png)
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC6.png)
+
+- Defaults for rest of Wizard
+
+- Click Yellow Flag, Finish deployment set up
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC7.png)
+
+- Defaults for rest of Wizard
+
+- DHCP is a good idea (On your LAN only), you can either integrate that within AD or on one of your linux lan systems
+
+- Go to Server Manager -> Manage -> Add Roles and Features
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC8.png)
+
+- Defaults for the rest of Wizard
+
+- Click on the yellow flag, Complete post deployment DHCP configuration, go with defaults
+
+Create a named Domain Admin and a named Domain User
+
+- In Server Manager -> AD DS -> Right click on AD01 -> select Active Directory Users and Computers
+
+- Open derek.local forest -> right click on Users -> select new -> select user
