@@ -138,3 +138,23 @@ Create a named Domain Admin and a named Domain User
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC14.png)
 
 ## WKS1
+
+- Make sure system is on your LAN Network
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC15.png)
+
+- Joined to your domain
+
+- Control Panel -> Network and Internet -> Network and Sharing Center -> Change Adapter Settings -> Ethernet0 -> Properties -> IPv4
+
+- Control panel -> System and Security -> System > In the Computer name, domain and work group settings section, Change Settings -> Click Change button next to 'To rename this computer or change its domain or workgroup'
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC16.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC17.png)
+
+- DHCP is a nice touch but not required
+
+
+# LAB - Windows Admin Center
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC18.png)
