@@ -89,3 +89,52 @@ Create a named Domain Admin and a named Domain User
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC11.png)
 
 - Click apply
+
+## FS01
+
+- Make sure system is on your LAN Network
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC12.png)
+
+- Before configuring Networking, use sconfig to turn updates to Manual
+
+- Open powershell, run as admin
+
+`sconfig`
+
+`5`
+
+`M`
+
+- Set Timezone to be EST
+- still in sconfig
+
+`sconfig`
+
+`9`
+
+-  select EST
+
+- Set the Hostname to be FS01
+
+- still in sconfig
+
+`sconfig`
+
+`2`
+
+- make hostname FS01
+
+- IP Address is 10.0.5.7
+
+- Go to Control Panel -> Network and Internet -> Network and Sharing Center -> Change Adapter Settings -> Ethernet0 -> Properties -> IPv4 
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC13.png)
+
+- Join to yourname.local
+
+- In FS01 -> Control Panel -> Select System and Security -> System _. In the Computer name, domain and work group settings section click settings
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC14.png)
+
+## WKS1
