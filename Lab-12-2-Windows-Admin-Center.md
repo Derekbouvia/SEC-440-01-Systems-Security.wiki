@@ -79,3 +79,13 @@ Create a named Domain Admin and a named Domain User
 - In Server Manager -> AD DS -> Right click on AD01 -> select Active Directory Users and Computers
 
 - Open derek.local forest -> right click on Users -> select new -> select user
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC9.png)
+
+- Double click on the new user after creation to open the user properties box -> Click member of -> click add
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC10.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC11.png)
+
+- Click apply
