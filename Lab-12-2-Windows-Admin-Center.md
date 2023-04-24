@@ -229,5 +229,18 @@ Create a named Domain Admin and a named Domain User
 
 - Click on ad01 -> Select manage as -> Log in with credentials -> click on ad01 again
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC32.png)
  
+## Deliverable 2:
 
+Under Tools -> Select Active Directory -> Select Browse -> Click Computers
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC33.png)
+
+- Under Tools -> Select DNS -> In forward lookup zones click on derek.local and a records tab pops up
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC34.png)
+
+## Deliverable 3. Figure out how to invoke a remote powershell session with AD01 (MGMT01 in screenshot)
+
+- Under Tools, Select powershell to invoke a remote session
