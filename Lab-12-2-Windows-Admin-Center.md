@@ -361,3 +361,9 @@ Action: Allow the connection, click finish
 `Get-Service winrm`
 
 `Get-NetFirewallRule -DisplayGroup 'Windows Remote Management' -PolicyStore ActiveStore -PolicyStoreSourceType GroupPolicy | Select DisplayName, Enabled`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC63.png)
+
+- Go back to fs01, retry connecting to wks1, log into the box with your derek-adm@derek.local domain credentials
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC64.png)
