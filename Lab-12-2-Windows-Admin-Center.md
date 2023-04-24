@@ -167,3 +167,12 @@ Create a named Domain Admin and a named Domain User
 
 - From here click Download Windows Admin Center Link
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC20.png)
+
+- From here click download
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC21.png)
+
+- Download Windows admin center -> go through Wizard and select defaults
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC22.png)
