@@ -267,3 +267,9 @@ https://server-essentials.com/support/windows-admin-center-connection-error-winr
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC38.png)
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC39.png)
+
+- Add a WMI Filer: https://server-essentials.com/support/wmi-filter-for-a-group-policy-that-queries-for-a-specific-version-of-windows-with-producttype
+
+- Right click 'WMI Filters' and create a filter called Windows PCs
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC40.png)
