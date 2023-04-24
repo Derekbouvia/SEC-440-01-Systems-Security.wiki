@@ -213,3 +213,21 @@ Create a named Domain Admin and a named Domain User
 
 ## Deliverable 1. Screenshot similar to the one below, showing three of your windows systems.
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC29.png)
+
+## Deliverable 2. Figure out how to add functionality to WAC that will allow us to manage AD and DNS Provide screenshots similar to the two below
+
+- Go to settings -> Available Extensions
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC30.png)
+
+- Select Active Directory -> Install -> Select DNS -> Install (its between available extensions and Name)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC31.png)
+
+- Active Directory
+
+- Click on ad01 -> Select manage as -> Log in with credentials -> click on ad01 again
+
+ 
+
