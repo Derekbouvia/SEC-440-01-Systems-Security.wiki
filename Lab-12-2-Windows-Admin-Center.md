@@ -244,3 +244,26 @@ Under Tools -> Select Active Directory -> Select Browse -> Click Computers
 ## Deliverable 3. Figure out how to invoke a remote powershell session with AD01 (MGMT01 in screenshot)
 
 - Under Tools, Select powershell to invoke a remote session
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC35.png)
+
+## Deliverable 4: Figure out how to deal with this error for wks1 and demonstrate your success by using the Remote Desktop Feature within WAC
+
+- Click Windows Admin Center in top left corner
+- Click wks1.derek.local and will get an error in image below
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC36.png)
+
+## To fix the error do the following,
+
+- In AD01, do some group policy management
+
+https://server-essentials.com/support/windows-admin-center-connection-error-winrm-cannot-complete-the-operation#
+
+- Launch the ad01 vm, click tools, select group policy management.
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC37.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC38.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC39.png)
