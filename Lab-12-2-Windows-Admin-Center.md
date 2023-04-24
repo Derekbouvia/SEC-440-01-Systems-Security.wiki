@@ -367,3 +367,16 @@ Action: Allow the connection, click finish
 - Go back to fs01, retry connecting to wks1, log into the box with your derek-adm@derek.local domain credentials
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC64.png)
+
+- Open wk1, select remote desktop tool and attempt to remote to wk1, you will get a message saying remote connections are not allowed, to fix this click 'go to settings'
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC65.png)
+
+- Click 'Allow remote connections to this computer', click save
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC66.png)
+
+- Go back to the remote desktop tool and retry remoting
+
+## DELIVERABLE 4:
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC69.png)
