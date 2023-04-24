@@ -273,3 +273,91 @@ https://server-essentials.com/support/windows-admin-center-connection-error-winr
 - Right click 'WMI Filters' and create a filter called Windows PCs
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC40.png)
+
+- Add a name and description and click add
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC41.png)
+
+- Add the query below to the window and click OK
+
+`select * from Win32_OperatingSystem where ProductType ="1"`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC42.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC43.png)
+
+- Click save
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC44.png)
+
+- Go to the Windows Admin Center GPO created earlier
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC45.png)
+
+- Add 'Domain Users' and 'Domain Computers' to Security Filtering and set WMI Filtering to the Windows PCs’ WMI Filter.
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC46.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC47.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC48.png)
+
+- Remove Authenticated Users from the Windows Admin Center GPO, click ok, click ok again on the warning message
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC49.png)
+
+Select the 'Delegation' tab, Select Add, Add Authenticated Users
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC50.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC51.png)
+
+- Right Click 'Windows Admin Center GPO', click edit
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC52.png)
+
+- Expand preferences -> expand control panel settings ->select services hive -> right click services -> select new -> select service
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC53.png)
+
+- Edit the settings to look like the image below, click apply, click ok
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC54.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC55.png)
+
+- Now we need to Enable the predefined Windows Firewall rule for WinRM traffic. In the same Group Policy select Computer Configuration -> Policies -> Windows Settings -> Security Settings -> Windows Firewall with Advanced Security -> Inbound Rules
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC56.png)
+
+- Right click, select new rule
+
+- New Inbound Rile Wizard
+
+- Rule Type: Predefined: Windows Remote Management, click next
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC57.png)
+
+- Predefined Rules: Only select second option, click next
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC58.png)
+
+Action: Allow the connection, click finish
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC59.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC60.png)
+
+- Exit Group Policy Management Editor, and go back to Group Policy Management, Select the settings tab, here you can double check to make sure your settings were changed
+
+![](https://github.com/Derekbouvia/SEC-440-01-Syhttps://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC61.pngstems-Security/blob/main/wiki_images/WAC61.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC62.png)
+
+- Open wks1, run a powershell as admin, run the following commands
+
+`gpupdate`
+
+`Get-Service winrm`
+
+`Get-NetFirewallRule -DisplayGroup 'Windows Remote Management' -PolicyStore ActiveStore -PolicyStoreSourceType GroupPolicy | Select DisplayName, Enabled`
