@@ -176,3 +176,40 @@ Create a named Domain Admin and a named Domain User
 - Download Windows admin center -> go through Wizard and select defaults
 
 ![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC22.png)
+
+- Open fs01.derek.local in chrome browser
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC23.png)
+
+- Add ad01 and wks1 to Windows Admin Centre
+
+- https://learn.microsoft.com/en-us/windows-server/manage/windows-admin-center/use/manage-servers
+
+- To add ad01
+
+-Click add -> Select Add Server
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC24.png)
+
+- Click 'Search active Directory' and type ad01 in to the search bar then select the ad box
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC25.png)
+
+- Click Add
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC26.png)
+
+- To add wks1
+
+- Click add -> Select add Windows PC
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC27.png)
+
+- Click search Active Directory -> Type wks1 into the search bar and select wks1 box
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/WAC28.png)
+
+- Click Add
+
+## Deliverable 1. Screenshot similar to the one below, showing three of your windows systems.
+
