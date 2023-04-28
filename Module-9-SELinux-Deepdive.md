@@ -52,3 +52,14 @@ sudo yum install policycoreutils policycoreutils-python-utils selinux-policy sel
 * switcheduser
 * guestuser
 * restrictedduser
+
+```
+useradd regularuser
+passwd regularuser
+useradd switcheduser
+passwd switcheduser
+useradd guestuser
+passwd guestuser
+useradd restrictedduser
+passwd restrictedduser
+```
