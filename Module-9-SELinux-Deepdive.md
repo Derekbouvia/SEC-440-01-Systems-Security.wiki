@@ -63,3 +63,145 @@ passwd guestuser
 useradd restrictedduser
 passwd restrictedduser
 ```
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL4.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL5.png)
+
+# Deliverable 2. What is the process domain for the sshd process? Take a screenshot with that domain highlighted.
+
+`ps -efZ | grep apache`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL6.png)
+
+# Deliverable 3. What is the selinux type for /var/www/html/index.html? Take a screenshot with that type highlighted
+
+`cd /var/www/html`
+
+`ls -lZ`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL7.png)
+
+- Copy /etc/redhat-release to /var/www/html
+
+`cp /etc/redhat-release /var/www/html`
+
+# Deliverable 4. Provide a screenshot similar to the one below
+
+- Open xubuntu-lan again, navigate to 10.0.5.6:80/redhat-release in chrome
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL8.png)
+
+- Examine the original context type of /etc/redhat-release.
+
+# Deliverable 5. What was it? Based upon the copy operation, what can you conclude happens during a copy?
+
+- The redhat-release contains information about the CentOS Linux distro. The file was moved to the /var/www/html folder by the copy operationand the file attributes changed to match folder 
+
+- Create a file in your sudo user's home directory and move it to /var/www/html
+
+- In web01
+
+`cd`
+
+`echo $USER $HOSTNAME > userhost.txt`
+
+`cat userhost.txt`
+
+`sudo mv userhost.txt /var/www/html`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL9.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL10.png)
+
+- Navigate to the file in chrome 10.0.5.100/userhost.txt, you should get an error.
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL11.png)
+
+# Deliverable 6.
+
+- 6a. What is the selinux type associated with your moved file?
+
+- unconfined
+
+- In web01
+
+`cd /var/www/html`
+
+`ls -lZ`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL12.png)
+
+- 6b. What happens to the selinux context when you move a file?
+
+- The context stays the same. If its copied the context will change
+
+- Examine /var/log/httpd/error_log for any reference to your new file.
+
+`cd /var/log/httpd`
+
+`cat error_log | grep userhost.txt`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL13.png)
+
+- This is where things start to go sideways. Everyone can read the file, including apache. Why is the permission denied?
+
+# Deliverable 7: Examine /var/log/audit/audit.log or use the semanage techniques shown in the video for any reference to the unfortunate file. What did you find?
+
+- Provide a screenshot of the relevant log entry.
+
+`cat /var/log/audit/audit.log | grep userhost.txt`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL14.png)
+
+- Make the fix using restorecon (might google this)
+- On web01
+
+`restorecon /var/www/html/userhost.txt`
+
+- On xubuntu-lan, Navigate to the file in chrome 10.0.5.100/userhost.txt
+
+- Provide another screenshot showing a successful browsing session to the file similar to this:
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL15.png)
+
+# Enabling User Dirs.
+
+- Figure out how to enable user directories for apache. These changes will involve modification of SELinux Boolean parameters as well as changing/setting the context of directories and files.
+
+- NOTE: Apache user directories allow access to files in the user’s home directory via a url like: http://10.0.5.100/~argus/
+
+- By default, it will want users to create a “public_html” folder in their home directory - and apache will look for an index.html file there.
+
+- For example, if Apache userdir is set up, the url above will translate to the following file location: /home/argus/public_html/index.html
+
+- To enable user directories for Apache, you will need to follow these steps:
+
+- Install the necessary packages:
+
+`sudo yum install httpd mod_userdir`
+
+- Edit the /etc/httpd/conf.d/userdir.conf and uncomment the line that loads the mod_userdir module by removing the # symbol at the beginning of the line:
+
+`cd /etc/httpd/conf.d`
+
+`nano userdir.conf`
+
+~ Comment out the following line: UserDir disabled
+~ Uncomment the following line: UserDir public_html
+
+- Create a public_html folder, then create an index page.
+
+`cd /home/regularuser`
+
+`mkdir public_html`
+
+`cd public_html`
+
+`nano index.html`
+
+~ add the following test to the file "regularuser index page"
+
+- Modify SELinux Boolean parameters to allow user directories for Apache. Run the following command to allow Apache to read user directories:
+
+`sudo setsebool -P httpd_read_user_content 1`
+
