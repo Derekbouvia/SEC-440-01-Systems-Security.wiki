@@ -193,6 +193,8 @@ passwd restrictedduser
 
 - Create a public_html folder, then create an index page.
 
+(Complete for all users)
+
 `cd /home/regularuser`
 
 `mkdir public_html`
