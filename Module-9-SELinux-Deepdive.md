@@ -189,6 +189,8 @@ passwd restrictedduser
 ~ Comment out the following line: UserDir disabled
 ~ Uncomment the following line: UserDir public_html
 
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL16.png)
+
 - Create a public_html folder, then create an index page.
 
 `cd /home/regularuser`
