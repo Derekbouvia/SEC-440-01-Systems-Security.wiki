@@ -234,3 +234,17 @@ passwd restrictedduser
 - Restart the Apache service to apply the changes:
 
 `sudo systemctl restart httpd`
+
+- In xubuntu-lan
+
+- After completing these steps, users can access their public_html directory via the URL http://10.0.5.100/~username/ and Apache will look for an index.html file in the public_html directory.
+
+# Deliverable 8. Provide a screenshot similar to the one below that shows an index page served from the the home directory of regularuser. Make sure to capture the directory and file permissions as well as current SELinux Enforcement, these changes should survive a reboot.
+
+- Screenshot of index page + ssh into the regularuser and execute the command below
+
+- In xubuntu-lan
+
+`ssh regularuser@10.0.5.100`
+
+`ls -lRZ`
