@@ -411,3 +411,5 @@ passwd restrictedduser
 `id`
 
 `sudo systemctl restart httpd`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL29.png)
