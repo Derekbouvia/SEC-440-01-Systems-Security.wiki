@@ -207,3 +207,15 @@ passwd restrictedduser
 
 `sudo setsebool -P httpd_read_user_content 1`
 
+`sudo setsebool -P httpd_enable_homedirs on`
+
+- Change the SELinux context of the user's home directory to allow Apache to access it.
+
+`sudo semanage fcontext -a -t httpd_sys_content_t "/home/regularuser/public_html(/.*)?"`
+
+`sudo semanage fcontext -a -t httpd_sys_content_t "/home/switcheduser/public_html(/.*)?"`
+
+`sudo semanage fcontext -a -t httpd_sys_content_t "/home/guestuser/public_html(/.*)?"`
+
+`sudo semanage fcontext -a -t httpd_sys_content_t "/home/restrictedduser/public_html(/.*)?"`
+
