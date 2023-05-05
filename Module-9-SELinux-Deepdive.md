@@ -248,3 +248,166 @@ passwd restrictedduser
 `ssh regularuser@10.0.5.100`
 
 `ls -lRZ`
+
+## SELinux and SSH Ports
+
+- In web01
+- semanage can be used to list and modify SELinux settings. Adjust SELinux to change the allowed ssh port from 22 to 2222.
+
+`sudo semanage port -a -t ssh_port_t -p tcp 2222`
+
+`sudo systemctl restart sshd`
+
+`semanage port -l | grep ssh`
+
+`firewall-cmd --permanent --zone=public --add-port=2222/tcp`
+
+`firewall-cmd --reload`
+
+`cd /etc/ssh`
+
+`nano sshd_config`
+
+~ find the line: #Port 22
+~ Below that line add: Port 2222
+~ save and exit
+
+`sudo systemctl reload sshd`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL17.png)
+
+# Deliverable 9. Provide screenshots showing an SSH connection from Xubuntu-LAN to rocky over port 2222.
+
+- In xubuntu-lan
+
+`ssh regularuser@10.0.5.100 -p 2222`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL18.png)
+
+# Preventing su
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL19.png)
+
+- Note the semanage login command used to switch regular user from the unconfined user to the user_u selinux user. Do this and then restart your ssh session as regularuser. Attempt to switch to switcheduser.
+
+- On web01
+
+`semanage login -a -s user_u regularuser`
+
+- On xubuntu-lan
+
+`ssh regularuser@10.0.5.100 -p 2222`
+
+`id -Z`
+
+`su - switcheduser`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL20.png)
+
+# Deliverable 10: Screenshot showing the selinux error in audit.log. See if you can find at least two denied messages such as these (note 1003 shows the link between the event and regular user:
+
+- On web01
+
+`cat /var/log/audit/audit.log | grep switcheduser | grep failed`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL21.png)
+
+# Guest User
+
+- Figure out how to associate the guestuser account with the guest_u SELinux user.
+ 
+- Provide a screenshot that shows the id -Z command run within a guestuser login
+
+- On web01
+
+`semanage login -a -s guest_u guestuser`
+
+- On xubuntu-lan
+
+`ssh guestuser@10.0.5.100 -p 2222`
+
+`id -Z`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL22.png)
+
+- SELinux bools (Boolean, true/false settings) can be used to adjust SELinux settings. The following booleans are associated with the guest_u SELinux user:
+
+`getsebool -a | grep guest`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL23.png)
+
+- As guestuser, create a bash script that outputs a friendly message:
+- In xubuntu-lan, in ssh session to guest user
+
+`nano friendly.sh`
+
+~ Type the following in the terminal: "Hi, this is a friendly message from your guest!"
+~ save and exit
+
+`chmod +x friendly.sh`
+
+`./friendly.sh`
+
+- Figure out how to set the guest_exec_content flag to "off" and do so permanently. This flag controls whether user's associated with guest_u can run executables.
+
+- In web01
+
+`sudo setsebool -P guest_exec_content false`
+
+- In xubuntu-lan, in ssh session to guest user
+
+`ls`
+
+`./friendly.sh`
+
+`ls -l`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL24.png)
+
+# Deliverable 11. Find a log entry that shows that SELinux prevented the execution of the script.
+
+- In web01
+
+`cat /var/log/audit/audit.log | grep friendly.sh`
+
+`journalctl | grep friendly.sh`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL25.png)
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL26.png)
+
+# Preventing sudo for a member of the wheel (sudoers) DAC group
+
+*As root stop httpd *add restricteduser to the wheel group
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL28.png)
+
+*Use sudo to restart httpd as restricteduser
+
+`systemctl stop httpd`
+
+`systemctl status httpd`
+
+`usermod -aG wheel restricteduser`
+
+~ exit, log in as restricteduser
+
+`systemctl restart httpd`
+
+`systemctl status httpd`
+
+![](https://github.com/Derekbouvia/SEC-440-01-Systems-Security/blob/main/wiki_images/SEL27.png)
+
+- Associate restricteduser to the user_u SELinux user. Logout as the restricted user, login again and reattempt the restart of httpd. This should fail.
+
+- On web01 (logged in as root)
+
+`semanage login -a -s user_u restricteduser`
+
+~ exit, log in as restricteduser
+
+`id -Z`
+
+`id`
+
+`sudo systemctl restart httpd`
