@@ -219,3 +219,16 @@ passwd restrictedduser
 
 `sudo semanage fcontext -a -t httpd_sys_content_t "/home/restrictedduser/public_html(/.*)?"`
 
+- Set the correct permissions for the user's public_html directory
+
+`chmod 755 /home/regularuser/public_html`
+
+`chmod 755 /home/switcheduser/public_html`
+
+`chmod 755 /home/guestuser/public_html`
+
+`chmod 755 /home/restrictedduser/public_html`
+
+- Restart the Apache service to apply the changes:
+
+`sudo systemctl restart httpd`
