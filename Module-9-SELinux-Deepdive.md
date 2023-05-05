@@ -201,7 +201,7 @@ passwd restrictedduser
 
 `nano index.html`
 
-~ add the following test to the file "regularuser index page"
+~ add the following text to the file "regularuser index page"
 
 - Modify SELinux Boolean parameters to allow user directories for Apache. Run the following command to allow Apache to read user directories:
 
